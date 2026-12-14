@@ -3,7 +3,7 @@ name = "pizza"
 version = "0.1.0"
 edition = "2021"
 description = "Pizza / İksir Ustası: dokunmatik tahtalar için iki kişilik kesirler oyunu"
-license = "MIT OR Apache-2.0"
+license = "GPL-3.0-or-later"
 repository = "https://github.com/ortancasamuray/pizza"
 
 [[bin]]
