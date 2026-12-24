@@ -169,6 +169,8 @@ pub struct Game {
     pub go_flash: f32,
     pub menu_armed: f32,
     pub quit: bool,
+    /// Menüde Hakkında kartı açık.
+    pub about: bool,
     pub cues: Vec<Cue>,
     pub sound_on: bool,
     rng: fastrand::Rng,
@@ -190,6 +192,7 @@ impl Game {
             go_flash: 0.0,
             menu_armed: 0.0,
             quit: false,
+            about: false,
             cues: Vec::new(),
             sound_on: true,
             rng: fastrand::Rng::with_seed(seed),
@@ -207,8 +210,8 @@ impl Game {
     }
 
     /// Menü yalnız bunlar değişince yeniden çizilir.
-    pub fn menu_signature(&self) -> (bool, Theme, u32) {
-        (self.sound_on, self.theme, self.duration)
+    pub fn menu_signature(&self) -> (bool, Theme, u32, bool) {
+        (self.sound_on, self.theme, self.duration, self.about)
     }
 
     pub fn order(&self, p: usize) -> &Order {
@@ -259,6 +262,10 @@ impl Game {
     }
 
     pub fn escape(&mut self) -> bool {
+        if self.about {
+            self.about = false;
+            return false;
+        }
         if self.state == State::Menu {
             self.quit = true;
             true
@@ -462,6 +469,18 @@ impl Game {
         match ev {
             TouchEvent::Down { id, player, pos } => match self.state {
                 State::Menu => {
+                    if self.about {
+                        if crate::hakkinda::kapat(crate::render::W, crate::render::H, 1.0).contains(pos) {
+                            self.about = false;
+                            self.sfx(Sfx::Tap);
+                        }
+                        return;
+                    }
+                    if b.about.contains(pos) {
+                        self.about = true;
+                        self.sfx(Sfx::Tap);
+                        return;
+                    }
                     for (i, r) in b.modes.iter().enumerate() {
                         if r.contains(pos) {
                             self.start_match(Difficulty::ALL[i]);

@@ -17,6 +17,7 @@
 mod canvas;
 mod fractions;
 mod game;
+mod hakkinda;
 mod input;
 mod orders;
 mod render;
@@ -65,7 +66,7 @@ struct App {
     stats: Option<(Instant, u32, Duration)>,
     /// Menü hareketsizdir: yalnız bir şey değişince yeniden çizilir.
     dirty: bool,
-    drawn_menu: Option<(bool, render::Theme, u32)>,
+    drawn_menu: Option<(bool, render::Theme, u32, bool)>,
     last_draw: Instant,
 }
 
@@ -102,6 +103,10 @@ impl App {
     fn key(&mut self, code: KeyCode, el: &ActiveEventLoop) {
         self.dirty = true;
         let g = &mut self.game;
+        // Hakkında kartı açıkken arkadaki menü çalışmaz.
+        if g.about && !matches!(code, KeyCode::Escape | KeyCode::F11) {
+            return;
+        }
         match code {
             KeyCode::Escape => {
                 if g.escape() {
@@ -355,6 +360,9 @@ fn preview(dir: &str) -> Result<(), String> {
     let mut g = Game::new(7);
     step(&mut g, 0.3);
     save(&g, "01-menu")?;
+    g.about = true;
+    save(&g, "00-hakkinda")?;
+    g.about = false;
     g.start_match(Difficulty::Kolay);
     step(&mut g, 1.4);
     save(&g, "02-geri-sayim")?;

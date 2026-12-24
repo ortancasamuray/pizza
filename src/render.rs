@@ -78,6 +78,7 @@ pub struct Buttons {
     pub duration: Rect,
     pub mute: Rect,
     pub quit: Rect,
+    pub about: Rect,
     pub menu: Rect,
     pub again: Rect,
     pub to_menu: Rect,
@@ -87,10 +88,11 @@ impl Buttons {
     pub const fn get() -> Self {
         Self {
             modes: [Rect::new(180.0, 400.0, 480.0, 300.0), Rect::new(720.0, 400.0, 480.0, 300.0), Rect::new(1260.0, 400.0, 480.0, 300.0)],
-            theme: Rect::new(285.0, H - 112.0, 400.0, 84.0),
-            duration: Rect::new(715.0, H - 112.0, 340.0, 84.0),
-            mute: Rect::new(1085.0, H - 112.0, 280.0, 84.0),
-            quit: Rect::new(1395.0, H - 112.0, 240.0, 84.0),
+            theme: Rect::new(165.0, H - 112.0, 400.0, 84.0),
+            duration: Rect::new(590.0, H - 112.0, 340.0, 84.0),
+            mute: Rect::new(955.0, H - 112.0, 280.0, 84.0),
+            about: Rect::new(1260.0, H - 112.0, 230.0, 84.0),
+            quit: Rect::new(1515.0, H - 112.0, 240.0, 84.0),
             menu: Rect::new(874.0, 950.0, 172.0, 110.0),
             again: Rect::new(W / 2.0 - 520.0, H - 150.0, 500.0, 120.0),
             to_menu: Rect::new(W / 2.0 + 20.0, H - 150.0, 500.0, 120.0),
@@ -830,12 +832,16 @@ fn draw_menu(c: &mut Canvas, g: &Game) {
         (b.theme, format!("TEMA: {}", g.theme.word()), 0x7C2D12),
         (b.duration, format!("SÜRE: {} sn", g.duration), 0x1E3A5F),
         (b.mute, (if g.sound_on { "SES: AÇIK" } else { "SES: KAPALI" }).to_string(), if g.sound_on { 0x1C5A3E } else { 0x2A3140 }),
+        (b.about, "HAKKINDA".to_string(), 0x475569),
         (b.quit, "ÇIKIŞ".to_string(), 0xB91C1C),
     ];
     for (r, text, col) in rows {
         c.rrect(r.x, r.y, r.w, r.h, 20.0, hex(col));
         c.rrect_stroke(r.x, r.y, r.w, r.h, 20.0, 3.0, hexa(WHITE, 0.7));
         c.text(&text, r.cx(), r.cy(), 32.0, hex(WHITE), Align::Center);
+    }
+    if g.about {
+        crate::hakkinda::ciz(c, W, H, 1.0);
     }
 }
 
