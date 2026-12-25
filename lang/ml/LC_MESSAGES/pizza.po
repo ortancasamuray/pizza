@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ml\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "കട്ടിയുള്ള ഫോണ്ട് കണ്ടെത്തിയില്ല (fonts-dejavu-core പാക്കേജ് വേണം)"
+
+msgid "1. OYUNCU"
+msgstr "കളിക്കാരൻ 1"
+
+msgid "2. OYUNCU"
+msgstr "കളിക്കാരൻ 2"
+
+msgid "Üç"
+msgstr "മൂന്ന്"
+
+msgid "Süre bitti!"
+msgstr "സമയം തീർന്നു!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "നിങ്ങൾ ഒന്നും വിളമ്പിയില്ല!"
+
+msgid "Hiç yanlış yok!"
+msgstr "ഒരു തെറ്റുപോലുമില്ല!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "കൂടുതൽ ശ്രദ്ധിക്കണം!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "തെറ്റില്ല, പക്ഷേ കൂടുതൽ വേഗം വേണം!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "കൂടുതൽ വേഗവും ശ്രദ്ധയും വേണം!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "{} ഭാഗമാക്കൽ പൂട്ടിയിരിക്കുന്നു!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "തുല്യ ഭിന്നം കൊണ്ട് തയ്യാറാക്കുക."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → {} കഷണത്തിൽ ഒതുങ്ങില്ല"
+
+msgid "Tepsi boşaltıldı."
+msgstr "തളിക ഒഴിച്ചു."
+
+msgid "Tepsi boş!"
+msgstr "തളിക ശൂന്യം!"
+
+msgid "Önce dilimleri doldur."
+msgstr "ആദ്യം കഷണങ്ങൾ നിറയ്ക്കുക."
+
+msgid "USTA ŞEF!"
+msgstr "വിദഗ്ധ ഷെഫ്!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "ഇനി ഓരോ വിളമ്പലിനും ×1.5 പോയിന്റ്"
+
+msgid "Usta şef!"
+msgstr "വിദഗ്ധ ഷെഫ്!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "ചോദിച്ചത് {} → ഉണ്ടാക്കിയത് {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "തെറ്റായ ഭിന്നം!"
+
+msgid "Yanlış kesir!"
+msgstr "തെറ്റായ ഭിന്നം!"
+
+msgid "Başla!"
+msgstr "തുടങ്ങൂ!"
+
+msgid "İki"
+msgstr "രണ്ട്"
+
+msgid "Bir"
+msgstr "ഒന്ന്"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "ഒന്നാം കളിക്കാരൻ ജയിച്ചു!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "രണ്ടാം കളിക്കാരൻ ജയിച്ചു!"
+
+msgid "Berabere!"
+msgstr "സമനില!"
+
+msgid "Pizza Ustası"
+msgstr "പിസ്സ വിദഗ്ധൻ"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "പതിപ്പ് {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "ടച്ച് ബോർഡിനായി രണ്ടുപേരുടെ ഭിന്നസംഖ്യാ കളി (പിസ്സ അല്ലെങ്കിൽ പാനീയം)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "സ്വതന്ത്ര സോഫ്റ്റ്‌വെയർ: GNU GPL 3.0 അല്ലെങ്കിൽ പുതിയത്"
+
+msgid "Sistem dili"
+msgstr "സിസ്റ്റം ഭാഷ"
+
+msgid "KAPAT"
+msgstr "അടയ്ക്കുക"
+
+msgid "Pizza / İksir Ustası"
+msgstr "പിസ്സ / മാന്ത്രികപാനീയ വിദഗ്ധൻ"
+
+msgid "KOLAY"
+msgstr "എളുപ്പം"
+
+msgid "ORTA"
+msgstr "ഇടത്തരം"
+
+msgid "USTA"
+msgstr "വിദഗ്ധൻ"
+
+msgid "Basit kesirler"
+msgstr "ലളിത ഭിന്നങ്ങൾ"
+
+msgid "Denk kesirler"
+msgstr "തുല്യ ഭിന്നങ്ങൾ"
+
+msgid "Toplama ve bileşik"
+msgstr "സങ്കലനവും മിശ്രസംഖ്യകളും"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "ഛേദങ്ങൾ 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "1/2 ചോദിച്ചാൽ 8 കഷണം കൊണ്ട് ചെയ്യുക"
+
+msgid "Sipariş paydası kilitli"
+msgstr "ഓർഡറിന്റെ ഛേദം പൂട്ടിയിരിക്കുന്നു"
+
+msgid "İki tepsi"
+msgstr "രണ്ട് തളിക"
+
+msgid "PİZZA"
+msgstr "പിസ്സ"
+
+msgid "İKSİR"
+msgstr "മാന്ത്രികപാനീയം"
+
+msgid "EMİN MİSİN?"
+msgstr "ഉറപ്പാണോ?"
+
+msgid "MENÜ"
+msgstr "മെനു"
+
+msgid "BAŞLA!"
+msgstr "തുടങ്ങൂ!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "വിദഗ്ധ ഷെഫ് ×1.5"
+
+msgid "SERİ"
+msgstr "തുടർച്ച"
+
+msgid "SİPARİŞ {}"
+msgstr "ഓർഡർ {}"
+
+msgid "TEZGAH"
+msgstr "കൗണ്ടർ"
+
+msgid "{} tam"
+msgstr "{} പൂർണം"
+
+msgid "{} tam {}"
+msgstr "{} പൂർണം {}"
+
+msgid "2 tepsi"
+msgstr "2 തളിക"
+
+msgid "{}'lik dilim"
+msgstr "{} കഷണം"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "ലോക്ക് ചെയ്തു"
+
+msgid "BÖL"
+msgstr "മുറിക്കുക"
+
+msgid "TEMİZLE"
+msgstr "ഒഴിക്കുക"
+
+msgid "SERVİS ET!"
+msgstr "വിളമ്പുക!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "ഓർഡർ വായിച്ച് തയ്യാറാകൂ!"
+
+msgid "{} KAZANDI!"
+msgstr "{} ജയിച്ചു!"
+
+msgid "BERABERE!"
+msgstr "സമനില!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "സമയം തീർന്നു!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "മോഡ്: {} ({})  ·  {}  ·  {} സെ."
+
+msgid "{} puan"
+msgstr "{} പോയിന്റ്"
+
+msgid "Doğru servis: {}"
+msgstr "ശരിയായി വിളമ്പിയത്: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "തെറ്റായി വിളമ്പിയത്: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "ഏറ്റവും നീണ്ട തുടർച്ച: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (വിദഗ്ധ ഷെഫ്!)"
+
+msgid "Tekrar çalış:"
+msgstr "വീണ്ടും പരിശീലിക്കുക:"
+
+msgid "TEKRAR OYNA"
+msgstr "വീണ്ടും കളിക്കുക"
+
+msgid "ANA MENÜ"
+msgstr "പ്രധാന മെനു"
+
+msgid "TEMA: {}"
+msgstr "തീം: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "സമയം: {} സെ."
+
+msgid "SES: AÇIK"
+msgstr "ശബ്ദം: ഓൺ"
+
+msgid "SES: KAPALI"
+msgstr "ശബ്ദം: ഓഫ്"
+
+msgid "HAKKINDA"
+msgstr "ആമുഖം"
+
+msgid "ÇIKIŞ"
+msgstr "നിർത്തുക"
+
+msgid "PİZZA USTASI"
+msgstr "പിസ്സ വിദഗ്ധൻ"
+
+msgid "İKSİR USTASI"
+msgstr "പാനീയ വിദഗ്ധൻ"
+
+msgid "Kesir Mutfağı"
+msgstr "ഭിന്നങ്ങളുടെ അടുക്കള"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "ഉപഭോക്താവ് ചോദിക്കുന്ന ഭിന്നം തളികയിൽ തയ്യാറാക്കി വിളമ്പൂ!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     തുല്യ ഭിന്നങ്ങളും ശരി!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "ഇടത് കളിക്കാരൻ 1 (നീല), വലത് കളിക്കാരൻ 2 (ഓറഞ്ച്). ഛേദം തിരഞ്ഞെടുത്ത് കഷണങ്ങളിൽ തൊടുക അല്ലെങ്കിൽ വിരൽ വലിക്കുക."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "ശരിയായ വിളമ്പൽ +100 പോയിന്റ്; തുടർച്ചയായി 3 ശരി = വിദഗ്ധ ഷെഫ്, പിന്നെ ഓരോ ശരിക്കും ×1.5. തെറ്റിന് 1.5 സെ. കാത്തിരിപ്പ്."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "സമയം തീരുമ്പോൾ കൂടുതൽ പോയിന്റുള്ളയാൾ ജയിക്കും."
+
+msgid "Aferin!"
+msgstr "കൊള്ളാം!"
+
+msgid "Bravo!"
+msgstr "ഭേഷ്!"
+
+msgid "Harika!"
+msgstr "ഗംഭീരം!"
+
+msgid "Süpersin!"
+msgstr "നിങ്ങൾ സൂപ്പർ!"
+
+msgid "Çok güzel!"
+msgstr "വളരെ നന്നായി!"
+
+msgid "Tebrikler!"
+msgstr "അഭിനന്ദനങ്ങൾ!"
+
+msgid "AFERİN!"
+msgstr "കൊള്ളാം!"
+
+msgid "BRAVO!"
+msgstr "ഭേഷ്!"
+
+msgid "HARİKA!"
+msgstr "ഗംഭീരം!"
+
+msgid "SÜPERSİN!"
+msgstr "നിങ്ങൾ സൂപ്പർ!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "വളരെ നന്നായി!"
+
+msgid "TEBRİKLER!"
+msgstr "അഭിനന്ദനങ്ങൾ!"
+
+msgid "saniye"
+msgstr "സെക്കൻഡ്"
+
+msgid "kilitli"
+msgstr "പൂട്ടി"

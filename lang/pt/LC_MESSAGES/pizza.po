@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: pt\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Tipo de letra negrito não encontrado (o pacote fonts-dejavu-core tem de estar instalado)"
+
+msgid "1. OYUNCU"
+msgstr "JOGADOR 1"
+
+msgid "2. OYUNCU"
+msgstr "JOGADOR 2"
+
+msgid "Üç"
+msgstr "Três"
+
+msgid "Süre bitti!"
+msgstr "Acabou o tempo!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "Não serviste nada!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Nem um erro!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "Tens de ter mais atenção!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "Nenhum erro, mas tens de ser mais rápido!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "Tens de ser mais rápido e mais atento!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "O corte em {} está bloqueado!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "Prepara com uma fração equivalente."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → não cabe em {} fatias"
+
+msgid "Tepsi boşaltıldı."
+msgstr "Tabuleiro esvaziado."
+
+msgid "Tepsi boş!"
+msgstr "O tabuleiro está vazio!"
+
+msgid "Önce dilimleri doldur."
+msgstr "Primeiro enche as fatias."
+
+msgid "USTA ŞEF!"
+msgstr "GRANDE CHEF!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "Agora cada serviço vale ×1,5"
+
+msgid "Usta şef!"
+msgstr "Grande chef!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "Pedido {} → feito {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "FRAÇÃO ERRADA!"
+
+msgid "Yanlış kesir!"
+msgstr "Fração errada!"
+
+msgid "Başla!"
+msgstr "Já!"
+
+msgid "İki"
+msgstr "Dois"
+
+msgid "Bir"
+msgstr "Um"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "O jogador um venceu!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "O jogador dois venceu!"
+
+msgid "Berabere!"
+msgstr "Empate!"
+
+msgid "Pizza Ustası"
+msgstr "Mestre das pizas"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Versão {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "Jogo de frações para dois em quadro tátil (piza ou poção)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Software livre: GNU GPL 3.0 ou posterior"
+
+msgid "Sistem dili"
+msgstr "Idioma do sistema"
+
+msgid "KAPAT"
+msgstr "FECHAR"
+
+msgid "Pizza / İksir Ustası"
+msgstr "Mestre das pizas / poções"
+
+msgid "KOLAY"
+msgstr "FÁCIL"
+
+msgid "ORTA"
+msgstr "MÉDIO"
+
+msgid "USTA"
+msgstr "PERITO"
+
+msgid "Basit kesirler"
+msgstr "Frações simples"
+
+msgid "Denk kesirler"
+msgstr "Frações equivalentes"
+
+msgid "Toplama ve bileşik"
+msgstr "Somas e números mistos"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "Denominadores 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "Pedem 1/2, faz com 8 fatias"
+
+msgid "Sipariş paydası kilitli"
+msgstr "Denominador do pedido bloqueado"
+
+msgid "İki tepsi"
+msgstr "Dois tabuleiros"
+
+msgid "PİZZA"
+msgstr "PIZA"
+
+msgid "İKSİR"
+msgstr "POÇÃO"
+
+msgid "EMİN MİSİN?"
+msgstr "DE CERTEZA?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "BAŞLA!"
+msgstr "JÁ!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "GRANDE CHEF ×1,5"
+
+msgid "SERİ"
+msgstr "SÉRIE"
+
+msgid "SİPARİŞ {}"
+msgstr "PEDIDO {}"
+
+msgid "TEZGAH"
+msgstr "BALCÃO"
+
+msgid "{} tam"
+msgstr "{} inteiros"
+
+msgid "{} tam {}"
+msgstr "{} inteiros {}"
+
+msgid "2 tepsi"
+msgstr "2 tabuleiros"
+
+msgid "{}'lik dilim"
+msgstr "{} fatias"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "BLOQUEADO"
+
+msgid "BÖL"
+msgstr "CORTAR"
+
+msgid "TEMİZLE"
+msgstr "LIMPAR"
+
+msgid "SERVİS ET!"
+msgstr "SERVIR!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "Lê os pedidos e prepara-te!"
+
+msgid "{} KAZANDI!"
+msgstr "{} VENCEU!"
+
+msgid "BERABERE!"
+msgstr "EMPATE!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "ACABOU O TEMPO!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "Modo: {} ({})  ·  {}  ·  {} s"
+
+msgid "{} puan"
+msgstr "{} pontos"
+
+msgid "Doğru servis: {}"
+msgstr "Serviços certos: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "Serviços errados: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "Maior série: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (Grande chef!)"
+
+msgid "Tekrar çalış:"
+msgstr "Volta a praticar:"
+
+msgid "TEKRAR OYNA"
+msgstr "JOGAR DE NOVO"
+
+msgid "ANA MENÜ"
+msgstr "MENU PRINCIPAL"
+
+msgid "TEMA: {}"
+msgstr "TEMA: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "TEMPO: {} s"
+
+msgid "SES: AÇIK"
+msgstr "SOM: LIGADO"
+
+msgid "SES: KAPALI"
+msgstr "SOM: DESLIGADO"
+
+msgid "HAKKINDA"
+msgstr "ACERCA"
+
+msgid "ÇIKIŞ"
+msgstr "SAIR"
+
+msgid "PİZZA USTASI"
+msgstr "MESTRE DAS PIZAS"
+
+msgid "İKSİR USTASI"
+msgstr "MESTRE DAS POÇÕES"
+
+msgid "Kesir Mutfağı"
+msgstr "Cozinha das frações"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "Prepara no tabuleiro a fração pedida pelo cliente e SERVE!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     as equivalentes também contam!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "Esquerda: jogador 1 (azul), direita: jogador 2 (laranja). Escolhe o denominador, toca nas fatias ou arrasta o dedo."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "Serviço certo +100 pontos; 3 seguidos = GRANDE CHEF, depois cada certo vale ×1,5. Um erro custa 1,5 s."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "Quando o tempo acaba, ganha quem tiver mais pontos."
+
+msgid "Aferin!"
+msgstr "Muito bem!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Fantástico!"
+
+msgid "Süpersin!"
+msgstr "És o máximo!"
+
+msgid "Çok güzel!"
+msgstr "Que bonito!"
+
+msgid "Tebrikler!"
+msgstr "Parabéns!"
+
+msgid "AFERİN!"
+msgstr "MUITO BEM!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "FANTÁSTICO!"
+
+msgid "SÜPERSİN!"
+msgstr "ÉS O MÁXIMO!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "QUE BONITO!"
+
+msgid "TEBRİKLER!"
+msgstr "PARABÉNS!"
+
+msgid "saniye"
+msgstr "segundos"
+
+msgid "kilitli"
+msgstr "bloqueado"

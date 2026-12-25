@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Fet stil hittades inte (paketet fonts-dejavu-core måste vara installerat)"
+
+msgid "1. OYUNCU"
+msgstr "SPELARE 1"
+
+msgid "2. OYUNCU"
+msgstr "SPELARE 2"
+
+msgid "Üç"
+msgstr "Tre"
+
+msgid "Süre bitti!"
+msgstr "Tiden är ute!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "Du serverade ingenting!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Inte ett enda fel!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "Du måste vara noggrannare!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "Inga fel, men du måste vara snabbare!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "Du måste vara snabbare och noggrannare!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "Delning i {} är låst!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "Gör det med ett likvärdigt bråk."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → går inte med {} bitar"
+
+msgid "Tepsi boşaltıldı."
+msgstr "Brickan tömdes."
+
+msgid "Tepsi boş!"
+msgstr "Brickan är tom!"
+
+msgid "Önce dilimleri doldur."
+msgstr "Fyll bitarna först."
+
+msgid "USTA ŞEF!"
+msgstr "MÄSTERKOCK!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "Nu räknas varje servering ×1,5"
+
+msgid "Usta şef!"
+msgstr "Mästerkock!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "Beställt {} → gjort {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "FEL BRÅK!"
+
+msgid "Yanlış kesir!"
+msgstr "Fel bråk!"
+
+msgid "Başla!"
+msgstr "Kör!"
+
+msgid "İki"
+msgstr "Två"
+
+msgid "Bir"
+msgstr "Ett"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Spelare ett vann!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Spelare två vann!"
+
+msgid "Berabere!"
+msgstr "Oavgjort!"
+
+msgid "Pizza Ustası"
+msgstr "Pizzamästaren"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Version {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "Bråkspel för två på pektavla (pizza eller trolldryck)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Fri programvara: GNU GPL 3.0 eller senare"
+
+msgid "Sistem dili"
+msgstr "Systemspråk"
+
+msgid "KAPAT"
+msgstr "STÄNG"
+
+msgid "Pizza / İksir Ustası"
+msgstr "Pizza- / trolldrycksmästaren"
+
+msgid "KOLAY"
+msgstr "LÄTT"
+
+msgid "ORTA"
+msgstr "MEDEL"
+
+msgid "USTA"
+msgstr "MÄSTARE"
+
+msgid "Basit kesirler"
+msgstr "Enkla bråk"
+
+msgid "Denk kesirler"
+msgstr "Likvärdiga bråk"
+
+msgid "Toplama ve bileşik"
+msgstr "Addition och blandad form"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "Nämnare 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "Beställt 1/2, gör med 8 bitar"
+
+msgid "Sipariş paydası kilitli"
+msgstr "Beställningens nämnare låst"
+
+msgid "İki tepsi"
+msgstr "Två brickor"
+
+msgid "PİZZA"
+msgstr "PIZZA"
+
+msgid "İKSİR"
+msgstr "TROLLDRYCK"
+
+msgid "EMİN MİSİN?"
+msgstr "SÄKERT?"
+
+msgid "MENÜ"
+msgstr "MENY"
+
+msgid "BAŞLA!"
+msgstr "KÖR!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "MÄSTERKOCK ×1,5"
+
+msgid "SERİ"
+msgstr "SVIT"
+
+msgid "SİPARİŞ {}"
+msgstr "BESTÄLLNING {}"
+
+msgid "TEZGAH"
+msgstr "DISK"
+
+msgid "{} tam"
+msgstr "{} hela"
+
+msgid "{} tam {}"
+msgstr "{} hela {}"
+
+msgid "2 tepsi"
+msgstr "2 brickor"
+
+msgid "{}'lik dilim"
+msgstr "{} bitar"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "LÅST"
+
+msgid "BÖL"
+msgstr "SKÄR"
+
+msgid "TEMİZLE"
+msgstr "TÖM"
+
+msgid "SERVİS ET!"
+msgstr "SERVERA!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "Läs beställningarna och gör dig redo!"
+
+msgid "{} KAZANDI!"
+msgstr "{} VANN!"
+
+msgid "BERABERE!"
+msgstr "OAVGJORT!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "TIDEN ÄR UTE!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "Läge: {} ({})  ·  {}  ·  {} s"
+
+msgid "{} puan"
+msgstr "{} poäng"
+
+msgid "Doğru servis: {}"
+msgstr "Rätt serverat: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "Fel serverat: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "Längsta svit: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (Mästerkock!)"
+
+msgid "Tekrar çalış:"
+msgstr "Öva igen:"
+
+msgid "TEKRAR OYNA"
+msgstr "SPELA IGEN"
+
+msgid "ANA MENÜ"
+msgstr "HUVUDMENY"
+
+msgid "TEMA: {}"
+msgstr "TEMA: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "TID: {} s"
+
+msgid "SES: AÇIK"
+msgstr "LJUD: PÅ"
+
+msgid "SES: KAPALI"
+msgstr "LJUD: AV"
+
+msgid "HAKKINDA"
+msgstr "OM"
+
+msgid "ÇIKIŞ"
+msgstr "AVSLUTA"
+
+msgid "PİZZA USTASI"
+msgstr "PIZZAMÄSTAREN"
+
+msgid "İKSİR USTASI"
+msgstr "TROLLDRYCKSMÄSTAREN"
+
+msgid "Kesir Mutfağı"
+msgstr "Bråkköket"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "Gör det beställda bråket på brickan och SERVERA!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     likvärdiga bråk går också bra!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "Vänster: spelare 1 (blå), höger: spelare 2 (orange). Välj nämnare, tryck på bitarna eller dra med fingret."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "Rätt servering +100 poäng; 3 i rad = MÄSTERKOCK, sedan räknas varje rätt ×1,5. Fel kostar 1,5 s."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "Den som har flest poäng när tiden är ute vinner."
+
+msgid "Aferin!"
+msgstr "Bra jobbat!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Underbart!"
+
+msgid "Süpersin!"
+msgstr "Du är super!"
+
+msgid "Çok güzel!"
+msgstr "Mycket fint!"
+
+msgid "Tebrikler!"
+msgstr "Grattis!"
+
+msgid "AFERİN!"
+msgstr "BRA JOBBAT!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "UNDERBART!"
+
+msgid "SÜPERSİN!"
+msgstr "DU ÄR SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "MYCKET FINT!"
+
+msgid "TEBRİKLER!"
+msgstr "GRATTIS!"
+
+msgid "saniye"
+msgstr "sekunder"
+
+msgid "kilitli"
+msgstr "låst"

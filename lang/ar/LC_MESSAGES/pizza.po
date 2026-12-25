@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "لم يُعثر على خط عريض (يجب تثبيت الحزمة fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "اللاعب 1"
+
+msgid "2. OYUNCU"
+msgstr "اللاعب 2"
+
+msgid "Üç"
+msgstr "ثلاثة"
+
+msgid "Süre bitti!"
+msgstr "انتهى الوقت!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "لم تقدّم شيئًا!"
+
+msgid "Hiç yanlış yok!"
+msgstr "دون أي خطأ!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "عليك أن تنتبه أكثر!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "لا أخطاء، لكن عليك أن تسرع!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "عليك أن تكون أسرع وأكثر انتباهًا!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "التقسيم إلى {} مقفل!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "حضّره بكسر مكافئ."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} ← لا يتسع في {} قطع"
+
+msgid "Tepsi boşaltıldı."
+msgstr "أُفرغت الصينية."
+
+msgid "Tepsi boş!"
+msgstr "الصينية فارغة!"
+
+msgid "Önce dilimleri doldur."
+msgstr "املأ القطع أولًا."
+
+msgid "USTA ŞEF!"
+msgstr "كبير الطهاة!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "الآن كل تقديم ×1.5 نقطة"
+
+msgid "Usta şef!"
+msgstr "كبير الطهاة!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "المطلوب {} ← المُعدّ {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "كسر خاطئ!"
+
+msgid "Yanlış kesir!"
+msgstr "كسر خاطئ!"
+
+msgid "Başla!"
+msgstr "ابدأ!"
+
+msgid "İki"
+msgstr "اثنان"
+
+msgid "Bir"
+msgstr "واحد"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "فاز اللاعب الأول!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "فاز اللاعب الثاني!"
+
+msgid "Berabere!"
+msgstr "تعادل!"
+
+msgid "Pizza Ustası"
+msgstr "سيد البيتزا"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "الإصدار {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "لعبة كسور للاعبين على السبورة اللمسية (بيتزا أو جرعة)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "برنامج حر: GNU GPL 3.0 أو أحدث"
+
+msgid "Sistem dili"
+msgstr "لغة النظام"
+
+msgid "KAPAT"
+msgstr "إغلاق"
+
+msgid "Pizza / İksir Ustası"
+msgstr "سيد البيتزا / الجرعات"
+
+msgid "KOLAY"
+msgstr "سهل"
+
+msgid "ORTA"
+msgstr "متوسط"
+
+msgid "USTA"
+msgstr "خبير"
+
+msgid "Basit kesirler"
+msgstr "كسور بسيطة"
+
+msgid "Denk kesirler"
+msgstr "كسور متكافئة"
+
+msgid "Toplama ve bileşik"
+msgstr "الجمع والأعداد الكسرية"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "المقامات 2، 3، 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "المطلوب 1/2 فحضّره بـ 8 قطع"
+
+msgid "Sipariş paydası kilitli"
+msgstr "مقام الطلب مقفل"
+
+msgid "İki tepsi"
+msgstr "صينيتان"
+
+msgid "PİZZA"
+msgstr "بيتزا"
+
+msgid "İKSİR"
+msgstr "جرعة"
+
+msgid "EMİN MİSİN?"
+msgstr "متأكد؟"
+
+msgid "MENÜ"
+msgstr "القائمة"
+
+msgid "BAŞLA!"
+msgstr "ابدأ!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "كبير الطهاة ×1.5"
+
+msgid "SERİ"
+msgstr "سلسلة"
+
+msgid "SİPARİŞ {}"
+msgstr "الطلب {}"
+
+msgid "TEZGAH"
+msgstr "المنضدة"
+
+msgid "{} tam"
+msgstr "{} كامل"
+
+msgid "{} tam {}"
+msgstr "{} كامل {}"
+
+msgid "2 tepsi"
+msgstr "صينيتان"
+
+msgid "{}'lik dilim"
+msgstr "{} قطع"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "مقفل"
+
+msgid "BÖL"
+msgstr "قطّع"
+
+msgid "TEMİZLE"
+msgstr "أفرغ"
+
+msgid "SERVİS ET!"
+msgstr "قدّم!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "اقرأ الطلبات واستعد!"
+
+msgid "{} KAZANDI!"
+msgstr "{} يفوز!"
+
+msgid "BERABERE!"
+msgstr "تعادل!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "انتهى الوقت!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "الوضع: {} ({})  ·  {}  ·  {} ث"
+
+msgid "{} puan"
+msgstr "{} نقطة"
+
+msgid "Doğru servis: {}"
+msgstr "تقديم صحيح: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "تقديم خاطئ: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "أطول سلسلة: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (كبير الطهاة!)"
+
+msgid "Tekrar çalış:"
+msgstr "راجع مجددًا:"
+
+msgid "TEKRAR OYNA"
+msgstr "العب مجددًا"
+
+msgid "ANA MENÜ"
+msgstr "القائمة الرئيسية"
+
+msgid "TEMA: {}"
+msgstr "السمة: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "الوقت: {} ث"
+
+msgid "SES: AÇIK"
+msgstr "الصوت: يعمل"
+
+msgid "SES: KAPALI"
+msgstr "الصوت: متوقف"
+
+msgid "HAKKINDA"
+msgstr "حول"
+
+msgid "ÇIKIŞ"
+msgstr "خروج"
+
+msgid "PİZZA USTASI"
+msgstr "سيد البيتزا"
+
+msgid "İKSİR USTASI"
+msgstr "سيد الجرعات"
+
+msgid "Kesir Mutfağı"
+msgstr "مطبخ الكسور"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "حضّر على صينيتك الكسر الذي يطلبه الزبون ثم قدّمه!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     الكسور المتكافئة مقبولة أيضًا!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "اليسار للاعب 1 (أزرق)، اليمين للاعب 2 (برتقالي). اختر المقام والمس القطع أو اسحب إصبعك."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "التقديم الصحيح +100 نقطة؛ 3 متتالية = كبير الطهاة، ثم كل صحيح ×1.5. الخطأ يكلف 1.5 ث."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "عند انتهاء الوقت يفوز صاحب أكثر النقاط."
+
+msgid "Aferin!"
+msgstr "أحسنت!"
+
+msgid "Bravo!"
+msgstr "برافو!"
+
+msgid "Harika!"
+msgstr "رائع!"
+
+msgid "Süpersin!"
+msgstr "أنت مذهل!"
+
+msgid "Çok güzel!"
+msgstr "جميل جدًا!"
+
+msgid "Tebrikler!"
+msgstr "تهانينا!"
+
+msgid "AFERİN!"
+msgstr "أحسنت!"
+
+msgid "BRAVO!"
+msgstr "برافو!"
+
+msgid "HARİKA!"
+msgstr "رائع!"
+
+msgid "SÜPERSİN!"
+msgstr "أنت مذهل!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "جميل جدًا!"
+
+msgid "TEBRİKLER!"
+msgstr "تهانينا!"
+
+msgid "saniye"
+msgstr "ثانية"
+
+msgid "kilitli"
+msgstr "مقفل"

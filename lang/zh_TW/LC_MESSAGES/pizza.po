@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_TW\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "找不到粗體字型（需要安裝 fonts-dejavu-core 套件）"
+
+msgid "1. OYUNCU"
+msgstr "玩家 1"
+
+msgid "2. OYUNCU"
+msgstr "玩家 2"
+
+msgid "Üç"
+msgstr "三"
+
+msgid "Süre bitti!"
+msgstr "時間到！"
+
+msgid "Hiç servis yapmadın!"
+msgstr "你一次都沒上菜！"
+
+msgid "Hiç yanlış yok!"
+msgstr "一題都沒錯！"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "要更仔細！"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "沒有錯誤，但要更快！"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "要更快也更仔細！"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "{} 等分已鎖定！"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "用等值分數來做。"
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → 無法放進 {} 塊"
+
+msgid "Tepsi boşaltıldı."
+msgstr "托盤已清空。"
+
+msgid "Tepsi boş!"
+msgstr "托盤是空的！"
+
+msgid "Önce dilimleri doldur."
+msgstr "先填滿小塊。"
+
+msgid "USTA ŞEF!"
+msgstr "大廚！"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "現在每次上菜 ×1.5 分"
+
+msgid "Usta şef!"
+msgstr "大廚！"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "要 {} → 做了 {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "分數不對！"
+
+msgid "Yanlış kesir!"
+msgstr "分數不對！"
+
+msgid "Başla!"
+msgstr "開始！"
+
+msgid "İki"
+msgstr "二"
+
+msgid "Bir"
+msgstr "一"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "玩家一獲勝！"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "玩家二獲勝！"
+
+msgid "Berabere!"
+msgstr "平手！"
+
+msgid "Pizza Ustası"
+msgstr "披薩大師"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "版本 {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "適用於觸控白板的雙人分數遊戲（披薩或魔藥）"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "自由軟體：GNU GPL 3.0 或更新版本"
+
+msgid "Sistem dili"
+msgstr "系統語言"
+
+msgid "KAPAT"
+msgstr "關閉"
+
+msgid "Pizza / İksir Ustası"
+msgstr "披薩 / 魔藥大師"
+
+msgid "KOLAY"
+msgstr "簡單"
+
+msgid "ORTA"
+msgstr "中等"
+
+msgid "USTA"
+msgstr "大師"
+
+msgid "Basit kesirler"
+msgstr "簡單分數"
+
+msgid "Denk kesirler"
+msgstr "等值分數"
+
+msgid "Toplama ve bileşik"
+msgstr "加法與帶分數"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "分母 2、3、4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "要 1/2，用 8 塊來做"
+
+msgid "Sipariş paydası kilitli"
+msgstr "訂單分母已鎖定"
+
+msgid "İki tepsi"
+msgstr "兩個托盤"
+
+msgid "PİZZA"
+msgstr "披薩"
+
+msgid "İKSİR"
+msgstr "魔藥"
+
+msgid "EMİN MİSİN?"
+msgstr "確定嗎？"
+
+msgid "MENÜ"
+msgstr "選單"
+
+msgid "BAŞLA!"
+msgstr "開始！"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "大廚 ×1.5"
+
+msgid "SERİ"
+msgstr "連對"
+
+msgid "SİPARİŞ {}"
+msgstr "訂單 {}"
+
+msgid "TEZGAH"
+msgstr "檯面"
+
+msgid "{} tam"
+msgstr "{} 個整的"
+
+msgid "{} tam {}"
+msgstr "{} 又 {}"
+
+msgid "2 tepsi"
+msgstr "2 個托盤"
+
+msgid "{}'lik dilim"
+msgstr "{} 塊"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "已鎖定"
+
+msgid "BÖL"
+msgstr "切分"
+
+msgid "TEMİZLE"
+msgstr "清空"
+
+msgid "SERVİS ET!"
+msgstr "上菜！"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "看訂單，準備好！"
+
+msgid "{} KAZANDI!"
+msgstr "{} 獲勝！"
+
+msgid "BERABERE!"
+msgstr "平手！"
+
+msgid "SÜRE BİTTİ!"
+msgstr "時間到！"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "模式：{}（{}）  ·  {}  ·  {} 秒"
+
+msgid "{} puan"
+msgstr "{} 分"
+
+msgid "Doğru servis: {}"
+msgstr "上菜正確：{}"
+
+msgid "Yanlış servis: {}"
+msgstr "上菜錯誤：{}"
+
+msgid "En uzun seri: {}{}"
+msgstr "最長連對：{}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  （大廚！）"
+
+msgid "Tekrar çalış:"
+msgstr "再練練："
+
+msgid "TEKRAR OYNA"
+msgstr "再玩一次"
+
+msgid "ANA MENÜ"
+msgstr "主選單"
+
+msgid "TEMA: {}"
+msgstr "主題：{}"
+
+msgid "SÜRE: {} sn"
+msgstr "時間：{} 秒"
+
+msgid "SES: AÇIK"
+msgstr "聲音：開"
+
+msgid "SES: KAPALI"
+msgstr "聲音：關"
+
+msgid "HAKKINDA"
+msgstr "關於"
+
+msgid "ÇIKIŞ"
+msgstr "離開"
+
+msgid "PİZZA USTASI"
+msgstr "披薩大師"
+
+msgid "İKSİR USTASI"
+msgstr "魔藥大師"
+
+msgid "Kesir Mutfağı"
+msgstr "分數廚房"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "在托盤上做出顧客要的分數，然後上菜！"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     等值分數也算對！"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "左側玩家 1（藍），右側玩家 2（橙）。選擇分母，點小塊或拖動手指。"
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "上菜正確 +100 分；連續 3 次正確 = 大廚，之後每次正確 ×1.5。上錯菜等待 1.5 秒。"
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "時間到時得分最高者獲勝。"
+
+msgid "Aferin!"
+msgstr "做得好！"
+
+msgid "Bravo!"
+msgstr "太棒了！"
+
+msgid "Harika!"
+msgstr "真精彩！"
+
+msgid "Süpersin!"
+msgstr "你真厲害！"
+
+msgid "Çok güzel!"
+msgstr "非常好！"
+
+msgid "Tebrikler!"
+msgstr "恭喜！"
+
+msgid "AFERİN!"
+msgstr "做得好！"
+
+msgid "BRAVO!"
+msgstr "太棒了！"
+
+msgid "HARİKA!"
+msgstr "真精彩！"
+
+msgid "SÜPERSİN!"
+msgstr "你真厲害！"
+
+msgid "ÇOK GÜZEL!"
+msgstr "非常好！"
+
+msgid "TEBRİKLER!"
+msgstr "恭喜！"
+
+msgid "saniye"
+msgstr "秒"
+
+msgid "kilitli"
+msgstr "已鎖定"

@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "굵은 글꼴을 찾을 수 없음 (fonts-dejavu-core 패키지 필요)"
+
+msgid "1. OYUNCU"
+msgstr "플레이어 1"
+
+msgid "2. OYUNCU"
+msgstr "플레이어 2"
+
+msgid "Üç"
+msgstr "셋"
+
+msgid "Süre bitti!"
+msgstr "시간이 끝났습니다!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "한 번도 내지 않았어요!"
+
+msgid "Hiç yanlış yok!"
+msgstr "틀린 문제가 없어요!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "더 주의해야 해요!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "틀린 것은 없지만 더 빨라야 해요!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "더 빠르고 더 주의 깊게!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "{}조각 나누기는 잠겨 있어요!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "크기가 같은 분수로 만드세요."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → {}조각으로는 안 돼요"
+
+msgid "Tepsi boşaltıldı."
+msgstr "쟁반을 비웠습니다."
+
+msgid "Tepsi boş!"
+msgstr "쟁반이 비었어요!"
+
+msgid "Önce dilimleri doldur."
+msgstr "먼저 조각을 채우세요."
+
+msgid "USTA ŞEF!"
+msgstr "최고 요리사!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "이제 낼 때마다 ×1.5점"
+
+msgid "Usta şef!"
+msgstr "최고 요리사!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "주문 {} → 만든 것 {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "틀린 분수!"
+
+msgid "Yanlış kesir!"
+msgstr "틀린 분수!"
+
+msgid "Başla!"
+msgstr "출발!"
+
+msgid "İki"
+msgstr "둘"
+
+msgid "Bir"
+msgstr "하나"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "첫 번째 플레이어 승리!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "두 번째 플레이어 승리!"
+
+msgid "Berabere!"
+msgstr "무승부!"
+
+msgid "Pizza Ustası"
+msgstr "피자 달인"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "버전 {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "터치 칠판용 2인 분수 게임 (피자 또는 물약)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "자유 소프트웨어: GNU GPL 3.0 이상"
+
+msgid "Sistem dili"
+msgstr "시스템 언어"
+
+msgid "KAPAT"
+msgstr "닫기"
+
+msgid "Pizza / İksir Ustası"
+msgstr "피자 / 물약 달인"
+
+msgid "KOLAY"
+msgstr "쉬움"
+
+msgid "ORTA"
+msgstr "보통"
+
+msgid "USTA"
+msgstr "고수"
+
+msgid "Basit kesirler"
+msgstr "간단한 분수"
+
+msgid "Denk kesirler"
+msgstr "크기가 같은 분수"
+
+msgid "Toplama ve bileşik"
+msgstr "덧셈과 대분수"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "분모 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "주문 1/2, 8조각으로 만들기"
+
+msgid "Sipariş paydası kilitli"
+msgstr "주문의 분모는 잠김"
+
+msgid "İki tepsi"
+msgstr "쟁반 두 개"
+
+msgid "PİZZA"
+msgstr "피자"
+
+msgid "İKSİR"
+msgstr "물약"
+
+msgid "EMİN MİSİN?"
+msgstr "정말요?"
+
+msgid "MENÜ"
+msgstr "메뉴"
+
+msgid "BAŞLA!"
+msgstr "시작!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "최고 요리사 ×1.5"
+
+msgid "SERİ"
+msgstr "연속"
+
+msgid "SİPARİŞ {}"
+msgstr "주문 {}"
+
+msgid "TEZGAH"
+msgstr "조리대"
+
+msgid "{} tam"
+msgstr "온전한 것 {}개"
+
+msgid "{} tam {}"
+msgstr "{}과 {}"
+
+msgid "2 tepsi"
+msgstr "쟁반 2개"
+
+msgid "{}'lik dilim"
+msgstr "{}조각"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "잠김"
+
+msgid "BÖL"
+msgstr "나누기"
+
+msgid "TEMİZLE"
+msgstr "비우기"
+
+msgid "SERVİS ET!"
+msgstr "내기!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "주문을 읽고 준비하세요!"
+
+msgid "{} KAZANDI!"
+msgstr "{} 승리!"
+
+msgid "BERABERE!"
+msgstr "무승부!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "시간이 끝났습니다!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "모드: {} ({})  ·  {}  ·  {}초"
+
+msgid "{} puan"
+msgstr "{}점"
+
+msgid "Doğru servis: {}"
+msgstr "맞게 냄: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "틀리게 냄: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "최다 연속: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (최고 요리사!)"
+
+msgid "Tekrar çalış:"
+msgstr "다시 연습:"
+
+msgid "TEKRAR OYNA"
+msgstr "다시 하기"
+
+msgid "ANA MENÜ"
+msgstr "메인 메뉴"
+
+msgid "TEMA: {}"
+msgstr "테마: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "시간: {}초"
+
+msgid "SES: AÇIK"
+msgstr "소리: 켬"
+
+msgid "SES: KAPALI"
+msgstr "소리: 끔"
+
+msgid "HAKKINDA"
+msgstr "정보"
+
+msgid "ÇIKIŞ"
+msgstr "나가기"
+
+msgid "PİZZA USTASI"
+msgstr "피자 달인"
+
+msgid "İKSİR USTASI"
+msgstr "물약 달인"
+
+msgid "Kesir Mutfağı"
+msgstr "분수 주방"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "손님이 원하는 분수를 쟁반에 만들어 내세요!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     크기가 같은 분수도 정답!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "왼쪽 플레이어 1(파랑), 오른쪽 플레이어 2(주황). 분모를 고르고 조각을 터치하거나 손가락으로 끄세요."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "맞으면 +100점, 3연속이면 최고 요리사가 되어 이후 ×1.5. 틀리면 1.5초 기다립니다."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "시간이 끝나면 점수가 가장 높은 사람이 이깁니다."
+
+msgid "Aferin!"
+msgstr "잘했어요!"
+
+msgid "Bravo!"
+msgstr "브라보!"
+
+msgid "Harika!"
+msgstr "훌륭해요!"
+
+msgid "Süpersin!"
+msgstr "최고예요!"
+
+msgid "Çok güzel!"
+msgstr "아주 좋아요!"
+
+msgid "Tebrikler!"
+msgstr "축하합니다!"
+
+msgid "AFERİN!"
+msgstr "잘했어요!"
+
+msgid "BRAVO!"
+msgstr "브라보!"
+
+msgid "HARİKA!"
+msgstr "훌륭해요!"
+
+msgid "SÜPERSİN!"
+msgstr "최고예요!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "아주 좋아요!"
+
+msgid "TEBRİKLER!"
+msgstr "축하합니다!"
+
+msgid "saniye"
+msgstr "초"
+
+msgid "kilitli"
+msgstr "잠김"

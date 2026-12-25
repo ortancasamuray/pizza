@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: es\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "No se encontró la letra negrita (debe estar instalado el paquete fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "JUGADOR 1"
+
+msgid "2. OYUNCU"
+msgstr "JUGADOR 2"
+
+msgid "Üç"
+msgstr "Tres"
+
+msgid "Süre bitti!"
+msgstr "¡Fin del tiempo!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "¡No serviste nada!"
+
+msgid "Hiç yanlış yok!"
+msgstr "¡Ni un solo fallo!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "¡Tienes que fijarte más!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "¡Sin fallos, pero tienes que ir más rápido!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "¡Tienes que ir más rápido y fijarte más!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "¡El corte en {} está bloqueado!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "Prepáralo con una fracción equivalente."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → no cabe en {} porciones"
+
+msgid "Tepsi boşaltıldı."
+msgstr "Bandeja vaciada."
+
+msgid "Tepsi boş!"
+msgstr "¡La bandeja está vacía!"
+
+msgid "Önce dilimleri doldur."
+msgstr "Llena antes las porciones."
+
+msgid "USTA ŞEF!"
+msgstr "¡CHEF MAESTRO!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "Ahora cada servicio vale ×1,5"
+
+msgid "Usta şef!"
+msgstr "¡Chef maestro!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "Se pidió {} → se hizo {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "¡FRACCIÓN INCORRECTA!"
+
+msgid "Yanlış kesir!"
+msgstr "¡Fracción incorrecta!"
+
+msgid "Başla!"
+msgstr "¡Ya!"
+
+msgid "İki"
+msgstr "Dos"
+
+msgid "Bir"
+msgstr "Uno"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "¡Gana el jugador uno!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "¡Gana el jugador dos!"
+
+msgid "Berabere!"
+msgstr "¡Empate!"
+
+msgid "Pizza Ustası"
+msgstr "Maestro pizzero"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Versión {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "Juego de fracciones para dos en pizarra táctil (pizza o poción)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Es software libre: GNU GPL 3.0 o posterior"
+
+msgid "Sistem dili"
+msgstr "Idioma del sistema"
+
+msgid "KAPAT"
+msgstr "CERRAR"
+
+msgid "Pizza / İksir Ustası"
+msgstr "Maestro pizzero / de pociones"
+
+msgid "KOLAY"
+msgstr "FÁCIL"
+
+msgid "ORTA"
+msgstr "MEDIO"
+
+msgid "USTA"
+msgstr "EXPERTO"
+
+msgid "Basit kesirler"
+msgstr "Fracciones simples"
+
+msgid "Denk kesirler"
+msgstr "Fracciones equivalentes"
+
+msgid "Toplama ve bileşik"
+msgstr "Sumas y números mixtos"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "Denominadores 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "Piden 1/2, hazlo con 8 porciones"
+
+msgid "Sipariş paydası kilitli"
+msgstr "Denominador del pedido bloqueado"
+
+msgid "İki tepsi"
+msgstr "Dos bandejas"
+
+msgid "PİZZA"
+msgstr "PIZZA"
+
+msgid "İKSİR"
+msgstr "POCIÓN"
+
+msgid "EMİN MİSİN?"
+msgstr "¿SEGURO?"
+
+msgid "MENÜ"
+msgstr "MENÚ"
+
+msgid "BAŞLA!"
+msgstr "¡YA!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "CHEF MAESTRO ×1,5"
+
+msgid "SERİ"
+msgstr "RACHA"
+
+msgid "SİPARİŞ {}"
+msgstr "PEDIDO {}"
+
+msgid "TEZGAH"
+msgstr "MOSTRADOR"
+
+msgid "{} tam"
+msgstr "{} enteros"
+
+msgid "{} tam {}"
+msgstr "{} enteros {}"
+
+msgid "2 tepsi"
+msgstr "2 bandejas"
+
+msgid "{}'lik dilim"
+msgstr "{} porciones"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "BLOQUEADO"
+
+msgid "BÖL"
+msgstr "CORTAR"
+
+msgid "TEMİZLE"
+msgstr "VACIAR"
+
+msgid "SERVİS ET!"
+msgstr "¡SERVIR!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "¡Lee los pedidos y prepárate!"
+
+msgid "{} KAZANDI!"
+msgstr "¡GANA {}!"
+
+msgid "BERABERE!"
+msgstr "¡EMPATE!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "¡FIN DEL TIEMPO!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "Modo: {} ({})  ·  {}  ·  {} s"
+
+msgid "{} puan"
+msgstr "{} puntos"
+
+msgid "Doğru servis: {}"
+msgstr "Servicios correctos: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "Servicios incorrectos: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "Mejor racha: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (¡Chef maestro!)"
+
+msgid "Tekrar çalış:"
+msgstr "Repasa:"
+
+msgid "TEKRAR OYNA"
+msgstr "JUGAR OTRA VEZ"
+
+msgid "ANA MENÜ"
+msgstr "MENÚ PRINCIPAL"
+
+msgid "TEMA: {}"
+msgstr "TEMA: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "TIEMPO: {} s"
+
+msgid "SES: AÇIK"
+msgstr "SONIDO: SÍ"
+
+msgid "SES: KAPALI"
+msgstr "SONIDO: NO"
+
+msgid "HAKKINDA"
+msgstr "ACERCA DE"
+
+msgid "ÇIKIŞ"
+msgstr "SALIR"
+
+msgid "PİZZA USTASI"
+msgstr "MAESTRO PIZZERO"
+
+msgid "İKSİR USTASI"
+msgstr "MAESTRO DE POCIONES"
+
+msgid "Kesir Mutfağı"
+msgstr "Cocina de fracciones"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "¡Prepara en tu bandeja la fracción que pide el cliente y SIRVE!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     ¡valen las equivalentes!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "Izquierda: jugador 1 (azul), derecha: jugador 2 (naranja). Elige el denominador y toca las porciones o arrastra el dedo."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "Servicio correcto +100 puntos; 3 seguidos = CHEF MAESTRO, y cada acierto vale ×1,5. Un fallo cuesta 1,5 s."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "Al acabar el tiempo gana quien tenga más puntos."
+
+msgid "Aferin!"
+msgstr "¡Bien hecho!"
+
+msgid "Bravo!"
+msgstr "¡Bravo!"
+
+msgid "Harika!"
+msgstr "¡Genial!"
+
+msgid "Süpersin!"
+msgstr "¡Eres increíble!"
+
+msgid "Çok güzel!"
+msgstr "¡Muy bien!"
+
+msgid "Tebrikler!"
+msgstr "¡Enhorabuena!"
+
+msgid "AFERİN!"
+msgstr "¡BIEN HECHO!"
+
+msgid "BRAVO!"
+msgstr "¡BRAVO!"
+
+msgid "HARİKA!"
+msgstr "¡GENIAL!"
+
+msgid "SÜPERSİN!"
+msgstr "¡ERES INCREÍBLE!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "¡MUY BIEN!"
+
+msgid "TEBRİKLER!"
+msgstr "¡ENHORABUENA!"
+
+msgid "saniye"
+msgstr "segundos"
+
+msgid "kilitli"
+msgstr "bloqueado"

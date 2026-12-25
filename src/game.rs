@@ -11,6 +11,7 @@
 //! puanı, serisi ve ceza süresi vardır. Yanlış servis yalnız o oyuncuyu
 //! 1,5 sn kilitler.
 
+use bacak_dil::trt;
 use crate::canvas::V2;
 use crate::fractions::{compare_hint, Frac};
 use crate::input::TouchEvent;
@@ -349,7 +350,7 @@ impl Game {
             return;
         }
         if locked == Some(d) {
-            pl.say(format!("{d}'lik dilim kilitli!"), "Denk bir kesirle hazırla.", 0xFF8C00, 1.6);
+            pl.say(trt("{}'lik dilim kilitli!", &[&d]), "Denk bir kesirle hazırla.", 0xFF8C00, 1.6);
             self.sfx(Sfx::Wrong);
             return;
         }
@@ -361,7 +362,7 @@ impl Game {
                 let made = pl.made();
                 let n = pl.trays.len();
                 pl.reset_trays(n, d);
-                pl.say(format!("{made} → {d} dilime sığmaz"), "Tepsi boşaltıldı.", 0xFF8C00, 1.6);
+                pl.say(trt("{} → {} dilime sığmaz", &[&made, &d]), "Tepsi boşaltıldı.", 0xFF8C00, 1.6);
             }
         }
         self.sfx(Sfx::Cut);
@@ -421,7 +422,7 @@ impl Game {
             pl.streak = 0;
             pl.lock = LOCK;
             pl.strokes.clear();
-            pl.missed.push(format!("{} istendi → {made} yapıldı", order.expr));
+            pl.missed.push(trt("{} istendi → {} yapıldı", &[&order.expr, &made]));
             pl.say("YANLIŞ KESİR!", compare_hint(made, order.target()), 0xFF5252, LOCK);
             self.sfx(Sfx::Wrong);
             self.say("Yanlış kesir!");
@@ -470,7 +471,7 @@ impl Game {
             TouchEvent::Down { id, player, pos } => match self.state {
                 State::Menu => {
                     if self.about {
-                        if crate::hakkinda::kapat(crate::render::W, crate::render::H, 1.0).contains(pos) {
+                        if crate::hakkinda::dokun(crate::render::W, crate::render::H, 1.0, pos.x, pos.y) {
                             self.about = false;
                             self.sfx(Sfx::Tap);
                         }

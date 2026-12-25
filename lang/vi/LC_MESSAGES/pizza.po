@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Không tìm thấy phông chữ đậm (cần gói fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "NGƯỜI CHƠI 1"
+
+msgid "2. OYUNCU"
+msgstr "NGƯỜI CHƠI 2"
+
+msgid "Üç"
+msgstr "Ba"
+
+msgid "Süre bitti!"
+msgstr "Hết giờ!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "Bạn chưa phục vụ món nào!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Không sai câu nào!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "Bạn cần cẩn thận hơn!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "Không sai, nhưng bạn cần nhanh hơn!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "Bạn cần nhanh hơn và cẩn thận hơn!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "Cách chia {} phần bị khóa!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "Hãy làm bằng phân số bằng nhau."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → không vừa {} miếng"
+
+msgid "Tepsi boşaltıldı."
+msgstr "Đã dọn khay."
+
+msgid "Tepsi boş!"
+msgstr "Khay trống!"
+
+msgid "Önce dilimleri doldur."
+msgstr "Hãy lấp các miếng trước."
+
+msgid "USTA ŞEF!"
+msgstr "BẾP TRƯỞNG!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "Giờ mỗi lần phục vụ ×1,5 điểm"
+
+msgid "Usta şef!"
+msgstr "Bếp trưởng!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "Yêu cầu {} → đã làm {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "SAI PHÂN SỐ!"
+
+msgid "Yanlış kesir!"
+msgstr "Sai phân số!"
+
+msgid "Başla!"
+msgstr "Bắt đầu!"
+
+msgid "İki"
+msgstr "Hai"
+
+msgid "Bir"
+msgstr "Một"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Người chơi một thắng!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Người chơi hai thắng!"
+
+msgid "Berabere!"
+msgstr "Hòa!"
+
+msgid "Pizza Ustası"
+msgstr "Bậc thầy pizza"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Phiên bản {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "Trò chơi phân số cho hai người trên bảng cảm ứng (pizza hoặc thuốc phép)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Phần mềm tự do: GNU GPL 3.0 trở lên"
+
+msgid "Sistem dili"
+msgstr "Ngôn ngữ hệ thống"
+
+msgid "KAPAT"
+msgstr "ĐÓNG"
+
+msgid "Pizza / İksir Ustası"
+msgstr "Bậc thầy pizza / thuốc phép"
+
+msgid "KOLAY"
+msgstr "DỄ"
+
+msgid "ORTA"
+msgstr "VỪA"
+
+msgid "USTA"
+msgstr "CAO THỦ"
+
+msgid "Basit kesirler"
+msgstr "Phân số đơn giản"
+
+msgid "Denk kesirler"
+msgstr "Phân số bằng nhau"
+
+msgid "Toplama ve bileşik"
+msgstr "Phép cộng và hỗn số"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "Mẫu số 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "Yêu cầu 1/2, làm bằng 8 miếng"
+
+msgid "Sipariş paydası kilitli"
+msgstr "Khóa mẫu số của đơn"
+
+msgid "İki tepsi"
+msgstr "Hai khay"
+
+msgid "PİZZA"
+msgstr "PIZZA"
+
+msgid "İKSİR"
+msgstr "THUỐC PHÉP"
+
+msgid "EMİN MİSİN?"
+msgstr "CHẮC CHƯA?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "BAŞLA!"
+msgstr "BẮT ĐẦU!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "BẾP TRƯỞNG ×1,5"
+
+msgid "SERİ"
+msgstr "CHUỖI"
+
+msgid "SİPARİŞ {}"
+msgstr "ĐƠN {}"
+
+msgid "TEZGAH"
+msgstr "QUẦY"
+
+msgid "{} tam"
+msgstr "{} nguyên"
+
+msgid "{} tam {}"
+msgstr "{} nguyên {}"
+
+msgid "2 tepsi"
+msgstr "2 khay"
+
+msgid "{}'lik dilim"
+msgstr "{} miếng"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "ĐÃ KHÓA"
+
+msgid "BÖL"
+msgstr "CẮT"
+
+msgid "TEMİZLE"
+msgstr "DỌN"
+
+msgid "SERVİS ET!"
+msgstr "PHỤC VỤ!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "Đọc đơn và chuẩn bị!"
+
+msgid "{} KAZANDI!"
+msgstr "{} THẮNG!"
+
+msgid "BERABERE!"
+msgstr "HÒA!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "HẾT GIỜ!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "Chế độ: {} ({})  ·  {}  ·  {} giây"
+
+msgid "{} puan"
+msgstr "{} điểm"
+
+msgid "Doğru servis: {}"
+msgstr "Phục vụ đúng: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "Phục vụ sai: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "Chuỗi dài nhất: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (Bếp trưởng!)"
+
+msgid "Tekrar çalış:"
+msgstr "Ôn lại:"
+
+msgid "TEKRAR OYNA"
+msgstr "CHƠI LẠI"
+
+msgid "ANA MENÜ"
+msgstr "MENU CHÍNH"
+
+msgid "TEMA: {}"
+msgstr "CHỦ ĐỀ: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "THỜI GIAN: {} giây"
+
+msgid "SES: AÇIK"
+msgstr "ÂM THANH: BẬT"
+
+msgid "SES: KAPALI"
+msgstr "ÂM THANH: TẮT"
+
+msgid "HAKKINDA"
+msgstr "GIỚI THIỆU"
+
+msgid "ÇIKIŞ"
+msgstr "THOÁT"
+
+msgid "PİZZA USTASI"
+msgstr "BẬC THẦY PIZZA"
+
+msgid "İKSİR USTASI"
+msgstr "BẬC THẦY THUỐC PHÉP"
+
+msgid "Kesir Mutfağı"
+msgstr "Nhà bếp phân số"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "Chuẩn bị phân số khách yêu cầu trên khay rồi PHỤC VỤ!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     phân số bằng nhau cũng được!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "Trái: người chơi 1 (xanh), phải: người chơi 2 (cam). Chọn mẫu số, chạm vào các miếng hoặc kéo ngón tay."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "Phục vụ đúng +100 điểm; đúng 3 lần liền = BẾP TRƯỞNG, sau đó mỗi lần đúng ×1,5. Sai phải chờ 1,5 giây."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "Hết giờ, ai nhiều điểm nhất sẽ thắng."
+
+msgid "Aferin!"
+msgstr "Giỏi lắm!"
+
+msgid "Bravo!"
+msgstr "Hoan hô!"
+
+msgid "Harika!"
+msgstr "Tuyệt vời!"
+
+msgid "Süpersin!"
+msgstr "Bạn thật siêu!"
+
+msgid "Çok güzel!"
+msgstr "Rất tốt!"
+
+msgid "Tebrikler!"
+msgstr "Chúc mừng!"
+
+msgid "AFERİN!"
+msgstr "GIỎI LẮM!"
+
+msgid "BRAVO!"
+msgstr "HOAN HÔ!"
+
+msgid "HARİKA!"
+msgstr "TUYỆT VỜI!"
+
+msgid "SÜPERSİN!"
+msgstr "BẠN THẬT SIÊU!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "RẤT TỐT!"
+
+msgid "TEBRİKLER!"
+msgstr "CHÚC MỪNG!"
+
+msgid "saniye"
+msgstr "giây"
+
+msgid "kilitli"
+msgstr "bị khóa"

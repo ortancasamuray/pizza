@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "मोटा फ़ॉन्ट नहीं मिला (fonts-dejavu-core पैकेज चाहिए)"
+
+msgid "1. OYUNCU"
+msgstr "खिलाड़ी 1"
+
+msgid "2. OYUNCU"
+msgstr "खिलाड़ी 2"
+
+msgid "Üç"
+msgstr "तीन"
+
+msgid "Süre bitti!"
+msgstr "समय पूरा हुआ!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "आपने कुछ नहीं परोसा!"
+
+msgid "Hiç yanlış yok!"
+msgstr "एक भी ग़लती नहीं!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "आपको ज़्यादा ध्यान देना होगा!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "कोई ग़लती नहीं, पर और तेज़ होना होगा!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "और तेज़ और ज़्यादा ध्यान से!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "{} टुकड़ों वाला बँटवारा बंद है!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "तुल्य भिन्न से बनाएँ।"
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → {} टुकड़ों में नहीं आता"
+
+msgid "Tepsi boşaltıldı."
+msgstr "थाली ख़ाली की गई।"
+
+msgid "Tepsi boş!"
+msgstr "थाली ख़ाली है!"
+
+msgid "Önce dilimleri doldur."
+msgstr "पहले टुकड़े भरें।"
+
+msgid "USTA ŞEF!"
+msgstr "उस्ताद शेफ़!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "अब हर परोस ×1.5 अंक"
+
+msgid "Usta şef!"
+msgstr "उस्ताद शेफ़!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "माँगा {} → बनाया {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "ग़लत भिन्न!"
+
+msgid "Yanlış kesir!"
+msgstr "ग़लत भिन्न!"
+
+msgid "Başla!"
+msgstr "शुरू!"
+
+msgid "İki"
+msgstr "दो"
+
+msgid "Bir"
+msgstr "एक"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "पहला खिलाड़ी जीता!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "दूसरा खिलाड़ी जीता!"
+
+msgid "Berabere!"
+msgstr "बराबरी!"
+
+msgid "Pizza Ustası"
+msgstr "पिज़्ज़ा उस्ताद"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "संस्करण {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "टच बोर्ड के लिए दो खिलाड़ियों का भिन्न खेल (पिज़्ज़ा या घोल)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "मुक्त सॉफ़्टवेयर: GNU GPL 3.0 या बाद का"
+
+msgid "Sistem dili"
+msgstr "सिस्टम की भाषा"
+
+msgid "KAPAT"
+msgstr "बंद करें"
+
+msgid "Pizza / İksir Ustası"
+msgstr "पिज़्ज़ा / जादुई घोल उस्ताद"
+
+msgid "KOLAY"
+msgstr "आसान"
+
+msgid "ORTA"
+msgstr "मध्यम"
+
+msgid "USTA"
+msgstr "उस्ताद"
+
+msgid "Basit kesirler"
+msgstr "सरल भिन्न"
+
+msgid "Denk kesirler"
+msgstr "तुल्य भिन्न"
+
+msgid "Toplama ve bileşik"
+msgstr "जोड़ और मिश्र संख्याएँ"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "हर 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "1/2 माँगा, 8 टुकड़ों से बनाएँ"
+
+msgid "Sipariş paydası kilitli"
+msgstr "ऑर्डर का हर बंद है"
+
+msgid "İki tepsi"
+msgstr "दो थालियाँ"
+
+msgid "PİZZA"
+msgstr "पिज़्ज़ा"
+
+msgid "İKSİR"
+msgstr "जादुई घोल"
+
+msgid "EMİN MİSİN?"
+msgstr "पक्का?"
+
+msgid "MENÜ"
+msgstr "मेनू"
+
+msgid "BAŞLA!"
+msgstr "शुरू!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "उस्ताद शेफ़ ×1.5"
+
+msgid "SERİ"
+msgstr "सिलसिला"
+
+msgid "SİPARİŞ {}"
+msgstr "ऑर्डर {}"
+
+msgid "TEZGAH"
+msgstr "काउंटर"
+
+msgid "{} tam"
+msgstr "{} पूरे"
+
+msgid "{} tam {}"
+msgstr "{} पूरे {}"
+
+msgid "2 tepsi"
+msgstr "2 थालियाँ"
+
+msgid "{}'lik dilim"
+msgstr "{} टुकड़े"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "लॉक है"
+
+msgid "BÖL"
+msgstr "काटें"
+
+msgid "TEMİZLE"
+msgstr "ख़ाली करें"
+
+msgid "SERVİS ET!"
+msgstr "परोसें!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "ऑर्डर पढ़ें, तैयार हो जाएँ!"
+
+msgid "{} KAZANDI!"
+msgstr "{} की जीत!"
+
+msgid "BERABERE!"
+msgstr "बराबरी!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "समय पूरा हुआ!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "मोड: {} ({})  ·  {}  ·  {} से॰"
+
+msgid "{} puan"
+msgstr "{} अंक"
+
+msgid "Doğru servis: {}"
+msgstr "सही परोसा: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "ग़लत परोसा: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "सबसे लंबा सिलसिला: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (उस्ताद शेफ़!)"
+
+msgid "Tekrar çalış:"
+msgstr "फिर अभ्यास करें:"
+
+msgid "TEKRAR OYNA"
+msgstr "फिर खेलें"
+
+msgid "ANA MENÜ"
+msgstr "मुख्य मेनू"
+
+msgid "TEMA: {}"
+msgstr "थीम: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "समय: {} से॰"
+
+msgid "SES: AÇIK"
+msgstr "आवाज़: चालू"
+
+msgid "SES: KAPALI"
+msgstr "आवाज़: बंद"
+
+msgid "HAKKINDA"
+msgstr "परिचय"
+
+msgid "ÇIKIŞ"
+msgstr "बाहर"
+
+msgid "PİZZA USTASI"
+msgstr "पिज़्ज़ा उस्ताद"
+
+msgid "İKSİR USTASI"
+msgstr "घोल उस्ताद"
+
+msgid "Kesir Mutfağı"
+msgstr "भिन्नों की रसोई"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "ग्राहक की माँगी भिन्न थाली में बनाएँ और परोसें!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     तुल्य भिन्न भी मान्य!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "बायाँ खिलाड़ी 1 (नीला), दायाँ खिलाड़ी 2 (नारंगी)। हर चुनें, टुकड़े छुएँ या उँगली खींचें।"
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "सही परोस +100 अंक; लगातार 3 सही = उस्ताद शेफ़, फिर हर सही ×1.5। ग़लत पर 1.5 से॰ रुकना।"
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "समय पूरा होने पर सबसे ज़्यादा अंक वाला जीतता है।"
+
+msgid "Aferin!"
+msgstr "शाबाश!"
+
+msgid "Bravo!"
+msgstr "वाह!"
+
+msgid "Harika!"
+msgstr "कमाल!"
+
+msgid "Süpersin!"
+msgstr "आप ज़बरदस्त हैं!"
+
+msgid "Çok güzel!"
+msgstr "बहुत बढ़िया!"
+
+msgid "Tebrikler!"
+msgstr "बधाई हो!"
+
+msgid "AFERİN!"
+msgstr "शाबाश!"
+
+msgid "BRAVO!"
+msgstr "वाह!"
+
+msgid "HARİKA!"
+msgstr "कमाल!"
+
+msgid "SÜPERSİN!"
+msgstr "आप ज़बरदस्त हैं!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "बहुत बढ़िया!"
+
+msgid "TEBRİKLER!"
+msgstr "बधाई हो!"
+
+msgid "saniye"
+msgstr "सेकंड"
+
+msgid "kilitli"
+msgstr "बंद"

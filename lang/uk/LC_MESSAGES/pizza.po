@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Жирний шрифт не знайдено (потрібен пакет fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "ГРАВЕЦЬ 1"
+
+msgid "2. OYUNCU"
+msgstr "ГРАВЕЦЬ 2"
+
+msgid "Üç"
+msgstr "Три"
+
+msgid "Süre bitti!"
+msgstr "Час вийшов!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "Нічого не подано!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Жодної помилки!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "Треба бути уважнішим!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "Помилок немає, але треба швидше!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "Треба швидше й уважніше!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "Поділ на {} закрито!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "Приготуй рівний дріб."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → не ділиться на {} часток"
+
+msgid "Tepsi boşaltıldı."
+msgstr "Тацю очищено."
+
+msgid "Tepsi boş!"
+msgstr "Таця порожня!"
+
+msgid "Önce dilimleri doldur."
+msgstr "Спершу заповни частки."
+
+msgid "USTA ŞEF!"
+msgstr "ШЕФ-КУХАР!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "Тепер кожна подача ×1,5"
+
+msgid "Usta şef!"
+msgstr "Шеф-кухар!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "Замовлено {} → зроблено {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "НЕПРАВИЛЬНИЙ ДРІБ!"
+
+msgid "Yanlış kesir!"
+msgstr "Неправильний дріб!"
+
+msgid "Başla!"
+msgstr "Почали!"
+
+msgid "İki"
+msgstr "Два"
+
+msgid "Bir"
+msgstr "Один"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Переміг перший гравець!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Переміг другий гравець!"
+
+msgid "Berabere!"
+msgstr "Нічия!"
+
+msgid "Pizza Ustası"
+msgstr "Майстер піци"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Версія {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "Гра з дробами на двох для сенсорної дошки (піца або зілля)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Вільна програма: GNU GPL 3.0 або новіша"
+
+msgid "Sistem dili"
+msgstr "Мова системи"
+
+msgid "KAPAT"
+msgstr "ЗАКРИТИ"
+
+msgid "Pizza / İksir Ustası"
+msgstr "Майстер піци / зілля"
+
+msgid "KOLAY"
+msgstr "ЛЕГКО"
+
+msgid "ORTA"
+msgstr "СЕРЕДНЬО"
+
+msgid "USTA"
+msgstr "МАЙСТЕР"
+
+msgid "Basit kesirler"
+msgstr "Прості дроби"
+
+msgid "Denk kesirler"
+msgstr "Рівні дроби"
+
+msgid "Toplama ve bileşik"
+msgstr "Додавання й мішані числа"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "Знаменники 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "Замовлено 1/2, зроби з 8 часток"
+
+msgid "Sipariş paydası kilitli"
+msgstr "Знаменник замовлення закрито"
+
+msgid "İki tepsi"
+msgstr "Дві таці"
+
+msgid "PİZZA"
+msgstr "ПІЦА"
+
+msgid "İKSİR"
+msgstr "ЗІЛЛЯ"
+
+msgid "EMİN MİSİN?"
+msgstr "ВПЕВНЕНІ?"
+
+msgid "MENÜ"
+msgstr "МЕНЮ"
+
+msgid "BAŞLA!"
+msgstr "ПОЧАЛИ!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "ШЕФ-КУХАР ×1,5"
+
+msgid "SERİ"
+msgstr "СЕРІЯ"
+
+msgid "SİPARİŞ {}"
+msgstr "ЗАМОВЛЕННЯ {}"
+
+msgid "TEZGAH"
+msgstr "СТІЙКА"
+
+msgid "{} tam"
+msgstr "цілих: {}"
+
+msgid "{} tam {}"
+msgstr "{} цілих {}"
+
+msgid "2 tepsi"
+msgstr "2 таці"
+
+msgid "{}'lik dilim"
+msgstr "часток: {}"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "ЗАБЛОКОВАНО"
+
+msgid "BÖL"
+msgstr "РІЗАТИ"
+
+msgid "TEMİZLE"
+msgstr "ОЧИСТИТИ"
+
+msgid "SERVİS ET!"
+msgstr "ПОДАТИ!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "Читай замовлення й готуйся!"
+
+msgid "{} KAZANDI!"
+msgstr "{} ПЕРЕМАГАЄ!"
+
+msgid "BERABERE!"
+msgstr "НІЧИЯ!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "ЧАС ВИЙШОВ!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "Режим: {} ({})  ·  {}  ·  {} с"
+
+msgid "{} puan"
+msgstr "Бали: {}"
+
+msgid "Doğru servis: {}"
+msgstr "Правильних подач: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "Неправильних подач: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "Найдовша серія: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (Шеф-кухар!)"
+
+msgid "Tekrar çalış:"
+msgstr "Повтори:"
+
+msgid "TEKRAR OYNA"
+msgstr "ГРАТИ ЗНОВУ"
+
+msgid "ANA MENÜ"
+msgstr "ГОЛОВНЕ МЕНЮ"
+
+msgid "TEMA: {}"
+msgstr "ТЕМА: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "ЧАС: {} с"
+
+msgid "SES: AÇIK"
+msgstr "ЗВУК: УВІМК"
+
+msgid "SES: KAPALI"
+msgstr "ЗВУК: ВИМК"
+
+msgid "HAKKINDA"
+msgstr "ПРО ПРОГРАМУ"
+
+msgid "ÇIKIŞ"
+msgstr "ВИХІД"
+
+msgid "PİZZA USTASI"
+msgstr "МАЙСТЕР ПІЦИ"
+
+msgid "İKSİR USTASI"
+msgstr "МАЙСТЕР ЗІЛЛЯ"
+
+msgid "Kesir Mutfağı"
+msgstr "Кухня дробів"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "Приготуй на таці дріб, який просить гість, і ПОДАЙ!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     рівні дроби теж підходять!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "Ліворуч гравець 1 (синій), праворуч гравець 2 (помаранчевий). Вибери знаменник, торкайся часток або веди пальцем."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "Правильна подача +100 балів; 3 поспіль = ШЕФ-КУХАР, далі кожна правильна ×1,5. Помилка забирає 1,5 с."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "Коли час вийде, перемагає той, у кого більше балів."
+
+msgid "Aferin!"
+msgstr "Молодець!"
+
+msgid "Bravo!"
+msgstr "Браво!"
+
+msgid "Harika!"
+msgstr "Чудово!"
+
+msgid "Süpersin!"
+msgstr "Ти супер!"
+
+msgid "Çok güzel!"
+msgstr "Дуже добре!"
+
+msgid "Tebrikler!"
+msgstr "Вітаємо!"
+
+msgid "AFERİN!"
+msgstr "МОЛОДЕЦЬ!"
+
+msgid "BRAVO!"
+msgstr "БРАВО!"
+
+msgid "HARİKA!"
+msgstr "ЧУДОВО!"
+
+msgid "SÜPERSİN!"
+msgstr "ТИ СУПЕР!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "ДУЖЕ ДОБРЕ!"
+
+msgid "TEBRİKLER!"
+msgstr "ВІТАЄМО!"
+
+msgid "saniye"
+msgstr "секунд"
+
+msgid "kilitli"
+msgstr "закрито"

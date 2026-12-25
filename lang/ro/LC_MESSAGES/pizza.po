@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ro\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Fontul aldin nu a fost găsit (pachetul fonts-dejavu-core trebuie instalat)"
+
+msgid "1. OYUNCU"
+msgstr "JUCĂTORUL 1"
+
+msgid "2. OYUNCU"
+msgstr "JUCĂTORUL 2"
+
+msgid "Üç"
+msgstr "Trei"
+
+msgid "Süre bitti!"
+msgstr "S-a terminat timpul!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "Nu ai servit nimic!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Nicio greșeală!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "Trebuie să fii mai atent!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "Nicio greșeală, dar trebuie să fii mai rapid!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "Trebuie să fii mai rapid și mai atent!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "Tăierea în {} este blocată!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "Prepară cu o fracție echivalentă."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → nu încape în {} felii"
+
+msgid "Tepsi boşaltıldı."
+msgstr "Tava a fost golită."
+
+msgid "Tepsi boş!"
+msgstr "Tava este goală!"
+
+msgid "Önce dilimleri doldur."
+msgstr "Umple întâi feliile."
+
+msgid "USTA ŞEF!"
+msgstr "MAESTRU BUCĂTAR!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "Acum fiecare servire valorează ×1,5"
+
+msgid "Usta şef!"
+msgstr "Maestru bucătar!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "Cerut {} → făcut {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "FRACȚIE GREȘITĂ!"
+
+msgid "Yanlış kesir!"
+msgstr "Fracție greșită!"
+
+msgid "Başla!"
+msgstr "Start!"
+
+msgid "İki"
+msgstr "Doi"
+
+msgid "Bir"
+msgstr "Unu"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "A câștigat primul jucător!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "A câștigat al doilea jucător!"
+
+msgid "Berabere!"
+msgstr "Egalitate!"
+
+msgid "Pizza Ustası"
+msgstr "Maestrul pizzei"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Versiunea {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "Joc cu fracții pentru doi pe tablă tactilă (pizza sau poțiune)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Software liber: GNU GPL 3.0 sau ulterioară"
+
+msgid "Sistem dili"
+msgstr "Limba sistemului"
+
+msgid "KAPAT"
+msgstr "ÎNCHIDE"
+
+msgid "Pizza / İksir Ustası"
+msgstr "Maestrul pizzei / poțiunilor"
+
+msgid "KOLAY"
+msgstr "UȘOR"
+
+msgid "ORTA"
+msgstr "MEDIU"
+
+msgid "USTA"
+msgstr "EXPERT"
+
+msgid "Basit kesirler"
+msgstr "Fracții simple"
+
+msgid "Denk kesirler"
+msgstr "Fracții echivalente"
+
+msgid "Toplama ve bileşik"
+msgstr "Adunare și numere mixte"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "Numitori 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "Se cere 1/2, fă din 8 felii"
+
+msgid "Sipariş paydası kilitli"
+msgstr "Numitorul comenzii este blocat"
+
+msgid "İki tepsi"
+msgstr "Două tăvi"
+
+msgid "PİZZA"
+msgstr "PIZZA"
+
+msgid "İKSİR"
+msgstr "POȚIUNE"
+
+msgid "EMİN MİSİN?"
+msgstr "SIGUR?"
+
+msgid "MENÜ"
+msgstr "MENIU"
+
+msgid "BAŞLA!"
+msgstr "START!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "MAESTRU BUCĂTAR ×1,5"
+
+msgid "SERİ"
+msgstr "SERIE"
+
+msgid "SİPARİŞ {}"
+msgstr "COMANDA {}"
+
+msgid "TEZGAH"
+msgstr "TEJGHEA"
+
+msgid "{} tam"
+msgstr "{} întregi"
+
+msgid "{} tam {}"
+msgstr "{} întregi {}"
+
+msgid "2 tepsi"
+msgstr "2 tăvi"
+
+msgid "{}'lik dilim"
+msgstr "{} felii"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "BLOCAT"
+
+msgid "BÖL"
+msgstr "TAIE"
+
+msgid "TEMİZLE"
+msgstr "GOLEȘTE"
+
+msgid "SERVİS ET!"
+msgstr "SERVEȘTE!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "Citește comenzile și pregătește-te!"
+
+msgid "{} KAZANDI!"
+msgstr "{} A CÂȘTIGAT!"
+
+msgid "BERABERE!"
+msgstr "EGALITATE!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "S-A TERMINAT TIMPUL!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "Mod: {} ({})  ·  {}  ·  {} s"
+
+msgid "{} puan"
+msgstr "{} puncte"
+
+msgid "Doğru servis: {}"
+msgstr "Serviri corecte: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "Serviri greșite: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "Cea mai lungă serie: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (Maestru bucătar!)"
+
+msgid "Tekrar çalış:"
+msgstr "Mai exersează:"
+
+msgid "TEKRAR OYNA"
+msgstr "JOACĂ DIN NOU"
+
+msgid "ANA MENÜ"
+msgstr "MENIU PRINCIPAL"
+
+msgid "TEMA: {}"
+msgstr "TEMĂ: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "TIMP: {} s"
+
+msgid "SES: AÇIK"
+msgstr "SUNET: DA"
+
+msgid "SES: KAPALI"
+msgstr "SUNET: NU"
+
+msgid "HAKKINDA"
+msgstr "DESPRE"
+
+msgid "ÇIKIŞ"
+msgstr "IEȘIRE"
+
+msgid "PİZZA USTASI"
+msgstr "MAESTRUL PIZZEI"
+
+msgid "İKSİR USTASI"
+msgstr "MAESTRUL POȚIUNILOR"
+
+msgid "Kesir Mutfağı"
+msgstr "Bucătăria fracțiilor"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "Prepară pe tavă fracția cerută de client și SERVEȘTE!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     și fracțiile echivalente sunt bune!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "Stânga: jucătorul 1 (albastru), dreapta: jucătorul 2 (portocaliu). Alege numitorul, atinge feliile sau trage cu degetul."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "Servire corectă +100 puncte; 3 la rând = MAESTRU BUCĂTAR, apoi fiecare corectă ×1,5. O greșeală costă 1,5 s."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "La sfârșitul timpului câștigă cine are mai multe puncte."
+
+msgid "Aferin!"
+msgstr "Bine lucrat!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Minunat!"
+
+msgid "Süpersin!"
+msgstr "Ești super!"
+
+msgid "Çok güzel!"
+msgstr "Foarte frumos!"
+
+msgid "Tebrikler!"
+msgstr "Felicitări!"
+
+msgid "AFERİN!"
+msgstr "BINE LUCRAT!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "MINUNAT!"
+
+msgid "SÜPERSİN!"
+msgstr "EȘTI SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "FOARTE FRUMOS!"
+
+msgid "TEBRİKLER!"
+msgstr "FELICITĂRI!"
+
+msgid "saniye"
+msgstr "secunde"
+
+msgid "kilitli"
+msgstr "blocat"

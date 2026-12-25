@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Tučné písmo nenalezeno (je třeba balíček fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "HRÁČ 1"
+
+msgid "2. OYUNCU"
+msgstr "HRÁČ 2"
+
+msgid "Üç"
+msgstr "Tři"
+
+msgid "Süre bitti!"
+msgstr "Konec času!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "Nic nebylo podáno!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Žádná chyba!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "Musíš dávat větší pozor!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "Žádná chyba, ale chce to rychleji!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "Chce to rychleji a pozorněji!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "Dělení na {} je zamčené!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "Připrav rovný zlomek."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → nejde na {} dílků"
+
+msgid "Tepsi boşaltıldı."
+msgstr "Tác vyprázdněn."
+
+msgid "Tepsi boş!"
+msgstr "Tác je prázdný!"
+
+msgid "Önce dilimleri doldur."
+msgstr "Nejdřív naplň dílky."
+
+msgid "USTA ŞEF!"
+msgstr "ŠÉFKUCHAŘ!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "Teď se každé podání počítá ×1,5"
+
+msgid "Usta şef!"
+msgstr "Šéfkuchař!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "Objednáno {} → připraveno {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "ŠPATNÝ ZLOMEK!"
+
+msgid "Yanlış kesir!"
+msgstr "Špatný zlomek!"
+
+msgid "Başla!"
+msgstr "Teď!"
+
+msgid "İki"
+msgstr "Dva"
+
+msgid "Bir"
+msgstr "Jedna"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Vyhrál první hráč!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Vyhrál druhý hráč!"
+
+msgid "Berabere!"
+msgstr "Remíza!"
+
+msgid "Pizza Ustası"
+msgstr "Mistr pizzy"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Verze {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "Hra se zlomky pro dva na dotykovou tabuli (pizza nebo lektvar)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Svobodný software: GNU GPL 3.0 nebo novější"
+
+msgid "Sistem dili"
+msgstr "Jazyk systému"
+
+msgid "KAPAT"
+msgstr "ZAVŘÍT"
+
+msgid "Pizza / İksir Ustası"
+msgstr "Mistr pizzy / lektvarů"
+
+msgid "KOLAY"
+msgstr "LEHKÁ"
+
+msgid "ORTA"
+msgstr "STŘEDNÍ"
+
+msgid "USTA"
+msgstr "MISTR"
+
+msgid "Basit kesirler"
+msgstr "Jednoduché zlomky"
+
+msgid "Denk kesirler"
+msgstr "Rovné zlomky"
+
+msgid "Toplama ve bileşik"
+msgstr "Sčítání a smíšená čísla"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "Jmenovatele 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "Objednána 1/2, udělej z 8 dílků"
+
+msgid "Sipariş paydası kilitli"
+msgstr "Jmenovatel objednávky zamčen"
+
+msgid "İki tepsi"
+msgstr "Dva tácy"
+
+msgid "PİZZA"
+msgstr "PIZZA"
+
+msgid "İKSİR"
+msgstr "LEKTVAR"
+
+msgid "EMİN MİSİN?"
+msgstr "OPRAVDU?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "BAŞLA!"
+msgstr "START!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "ŠÉFKUCHAŘ ×1,5"
+
+msgid "SERİ"
+msgstr "SÉRIE"
+
+msgid "SİPARİŞ {}"
+msgstr "OBJEDNÁVKA {}"
+
+msgid "TEZGAH"
+msgstr "PULT"
+
+msgid "{} tam"
+msgstr "celé: {}"
+
+msgid "{} tam {}"
+msgstr "{} celé {}"
+
+msgid "2 tepsi"
+msgstr "2 tácy"
+
+msgid "{}'lik dilim"
+msgstr "dílky: {}"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "ZAMČENO"
+
+msgid "BÖL"
+msgstr "KRÁJET"
+
+msgid "TEMİZLE"
+msgstr "VYPRÁZDNIT"
+
+msgid "SERVİS ET!"
+msgstr "PODÁVAT!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "Čti objednávky a připrav se!"
+
+msgid "{} KAZANDI!"
+msgstr "{} VYHRÁVÁ!"
+
+msgid "BERABERE!"
+msgstr "REMÍZA!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "KONEC ČASU!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "Režim: {} ({})  ·  {}  ·  {} s"
+
+msgid "{} puan"
+msgstr "Body: {}"
+
+msgid "Doğru servis: {}"
+msgstr "Správně podáno: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "Špatně podáno: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "Nejdelší série: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (Šéfkuchař!)"
+
+msgid "Tekrar çalış:"
+msgstr "Zopakuj si:"
+
+msgid "TEKRAR OYNA"
+msgstr "HRÁT ZNOVU"
+
+msgid "ANA MENÜ"
+msgstr "HLAVNÍ MENU"
+
+msgid "TEMA: {}"
+msgstr "MOTIV: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "ČAS: {} s"
+
+msgid "SES: AÇIK"
+msgstr "ZVUK: ZAP."
+
+msgid "SES: KAPALI"
+msgstr "ZVUK: VYP."
+
+msgid "HAKKINDA"
+msgstr "O APLIKACI"
+
+msgid "ÇIKIŞ"
+msgstr "KONEC"
+
+msgid "PİZZA USTASI"
+msgstr "MISTR PIZZY"
+
+msgid "İKSİR USTASI"
+msgstr "MISTR LEKTVARŮ"
+
+msgid "Kesir Mutfağı"
+msgstr "Kuchyně zlomků"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "Připrav na tácu zlomek, který host chce, a PODÁVEJ!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     rovné zlomky platí taky!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "Vlevo hráč 1 (modrý), vpravo hráč 2 (oranžový). Vyber jmenovatel, dotýkej se dílků nebo táhni prstem."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "Správné podání +100 bodů; 3 za sebou = ŠÉFKUCHAŘ, pak každé správné ×1,5. Chyba stojí 1,5 s."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "Po vypršení času vyhrává ten, kdo má nejvíc bodů."
+
+msgid "Aferin!"
+msgstr "Dobrá práce!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Skvělé!"
+
+msgid "Süpersin!"
+msgstr "Jsi super!"
+
+msgid "Çok güzel!"
+msgstr "Moc hezké!"
+
+msgid "Tebrikler!"
+msgstr "Gratulujeme!"
+
+msgid "AFERİN!"
+msgstr "DOBRÁ PRÁCE!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "SKVĚLÉ!"
+
+msgid "SÜPERSİN!"
+msgstr "JSI SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "MOC HEZKÉ!"
+
+msgid "TEBRİKLER!"
+msgstr "GRATULUJEME!"
+
+msgid "saniye"
+msgstr "sekund"
+
+msgid "kilitli"
+msgstr "zamčeno"

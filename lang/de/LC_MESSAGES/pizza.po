@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Fette Schrift nicht gefunden (Paket fonts-dejavu-core muss installiert sein)"
+
+msgid "1. OYUNCU"
+msgstr "SPIELER 1"
+
+msgid "2. OYUNCU"
+msgstr "SPIELER 2"
+
+msgid "Üç"
+msgstr "Drei"
+
+msgid "Süre bitti!"
+msgstr "Zeit abgelaufen!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "Du hast nichts serviert!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Kein einziger Fehler!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "Du musst besser aufpassen!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "Keine Fehler, aber du musst schneller sein!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "Du musst schneller und genauer sein!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "Teilung in {} ist gesperrt!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "Nimm einen gleichwertigen Bruch."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → passt nicht in {} Stücke"
+
+msgid "Tepsi boşaltıldı."
+msgstr "Tablett geleert."
+
+msgid "Tepsi boş!"
+msgstr "Das Tablett ist leer!"
+
+msgid "Önce dilimleri doldur."
+msgstr "Fülle zuerst die Stücke."
+
+msgid "USTA ŞEF!"
+msgstr "MEISTERKOCH!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "Jetzt zählt jedes Servieren ×1,5"
+
+msgid "Usta şef!"
+msgstr "Meisterkoch!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "{} bestellt → {} gemacht"
+
+msgid "YANLIŞ KESİR!"
+msgstr "FALSCHER BRUCH!"
+
+msgid "Yanlış kesir!"
+msgstr "Falscher Bruch!"
+
+msgid "Başla!"
+msgstr "Los!"
+
+msgid "İki"
+msgstr "Zwei"
+
+msgid "Bir"
+msgstr "Eins"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Spieler eins gewinnt!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Spieler zwei gewinnt!"
+
+msgid "Berabere!"
+msgstr "Unentschieden!"
+
+msgid "Pizza Ustası"
+msgstr "Pizzameister"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Version {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "Bruchspiel für zwei an der Touch-Tafel (Pizza oder Zaubertrank)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Freie Software: GNU GPL 3.0 oder später"
+
+msgid "Sistem dili"
+msgstr "Systemsprache"
+
+msgid "KAPAT"
+msgstr "SCHLIESSEN"
+
+msgid "Pizza / İksir Ustası"
+msgstr "Pizza- / Trankmeister"
+
+msgid "KOLAY"
+msgstr "LEICHT"
+
+msgid "ORTA"
+msgstr "MITTEL"
+
+msgid "USTA"
+msgstr "MEISTER"
+
+msgid "Basit kesirler"
+msgstr "Einfache Brüche"
+
+msgid "Denk kesirler"
+msgstr "Gleichwertige Brüche"
+
+msgid "Toplama ve bileşik"
+msgstr "Addition und gemischte Zahlen"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "Nenner 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "1/2 bestellt, mit 8 Stücken machen"
+
+msgid "Sipariş paydası kilitli"
+msgstr "Nenner der Bestellung gesperrt"
+
+msgid "İki tepsi"
+msgstr "Zwei Tabletts"
+
+msgid "PİZZA"
+msgstr "PIZZA"
+
+msgid "İKSİR"
+msgstr "ZAUBERTRANK"
+
+msgid "EMİN MİSİN?"
+msgstr "SICHER?"
+
+msgid "MENÜ"
+msgstr "MENÜ"
+
+msgid "BAŞLA!"
+msgstr "START!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "MEISTERKOCH ×1,5"
+
+msgid "SERİ"
+msgstr "SERIE"
+
+msgid "SİPARİŞ {}"
+msgstr "BESTELLUNG {}"
+
+msgid "TEZGAH"
+msgstr "THEKE"
+
+msgid "{} tam"
+msgstr "{} Ganze"
+
+msgid "{} tam {}"
+msgstr "{} Ganze {}"
+
+msgid "2 tepsi"
+msgstr "2 Tabletts"
+
+msgid "{}'lik dilim"
+msgstr "{} Stücke"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "GESPERRT"
+
+msgid "BÖL"
+msgstr "TEILEN"
+
+msgid "TEMİZLE"
+msgstr "LEEREN"
+
+msgid "SERVİS ET!"
+msgstr "SERVIEREN!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "Lies die Bestellungen, mach dich bereit!"
+
+msgid "{} KAZANDI!"
+msgstr "{} GEWINNT!"
+
+msgid "BERABERE!"
+msgstr "UNENTSCHIEDEN!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "ZEIT ABGELAUFEN!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "Modus: {} ({})  ·  {}  ·  {} s"
+
+msgid "{} puan"
+msgstr "{} Punkte"
+
+msgid "Doğru servis: {}"
+msgstr "Richtig serviert: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "Falsch serviert: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "Längste Serie: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (Meisterkoch!)"
+
+msgid "Tekrar çalış:"
+msgstr "Noch einmal üben:"
+
+msgid "TEKRAR OYNA"
+msgstr "NOCHMAL SPIELEN"
+
+msgid "ANA MENÜ"
+msgstr "HAUPTMENÜ"
+
+msgid "TEMA: {}"
+msgstr "THEMA: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "ZEIT: {} s"
+
+msgid "SES: AÇIK"
+msgstr "TON: AN"
+
+msgid "SES: KAPALI"
+msgstr "TON: AUS"
+
+msgid "HAKKINDA"
+msgstr "ÜBER"
+
+msgid "ÇIKIŞ"
+msgstr "BEENDEN"
+
+msgid "PİZZA USTASI"
+msgstr "PIZZAMEISTER"
+
+msgid "İKSİR USTASI"
+msgstr "TRANKMEISTER"
+
+msgid "Kesir Mutfağı"
+msgstr "Bruchküche"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "Bereite den bestellten Bruch auf dem Tablett zu und SERVIERE!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     gleichwertige Brüche zählen auch!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "Linke Hälfte Spieler 1 (blau), rechte Hälfte Spieler 2 (orange). Wähle den Nenner, tippe auf die Stücke oder ziehe mit dem Finger."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "Richtig serviert +100 Punkte; 3 richtige in Folge = MEISTERKOCH, danach zählt jedes richtige ×1,5. Falsch kostet 1,5 s."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "Wer am Ende die meisten Punkte hat, gewinnt."
+
+msgid "Aferin!"
+msgstr "Gut gemacht!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Wunderbar!"
+
+msgid "Süpersin!"
+msgstr "Du bist super!"
+
+msgid "Çok güzel!"
+msgstr "Sehr schön!"
+
+msgid "Tebrikler!"
+msgstr "Glückwunsch!"
+
+msgid "AFERİN!"
+msgstr "GUT GEMACHT!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "WUNDERBAR!"
+
+msgid "SÜPERSİN!"
+msgstr "DU BIST SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "SEHR SCHÖN!"
+
+msgid "TEBRİKLER!"
+msgstr "GLÜCKWUNSCH!"
+
+msgid "saniye"
+msgstr "Sekunden"
+
+msgid "kilitli"
+msgstr "gesperrt"

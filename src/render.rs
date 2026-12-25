@@ -12,6 +12,7 @@
 //! Dokunulan dilimi bulma ([`tray_hit`]) de buradadır, çünkü çizimle aynı
 //! geometriyi kullanmalıdır.
 
+use bacak_dil::trt;
 use std::f32::consts::TAU;
 
 use crate::canvas::{hex, hexa, mix, v2, Align, Canvas, V2};
@@ -565,7 +566,7 @@ fn draw_bubble(c: &mut Canvas, g: &Game, p: usize, ob: Rect) {
     c.polygon(&[v2(tx - 22.0, ob.y + ob.h - 2.0), v2(tx + 22.0, ob.y + ob.h - 2.0), v2(tx, ob.y + ob.h + 22.0)], hex(0xFFFBEB));
     c.rrect_stroke(ob.x, ob.y, ob.w, ob.h, 26.0, 4.0, hex(light));
     draw_customer(c, ob.x + 62.0, ob.y + 82.0, g.theme);
-    c.text(&format!("SİPARİŞ {}", pl.order_no + 1), ob.x + 120.0, ob.y + 24.0, 22.0, hex(0x92400E), Align::Left);
+    c.text(&trt("SİPARİŞ {}", &[&(pl.order_no + 1)]), ob.x + 120.0, ob.y + 24.0, 22.0, hex(0x92400E), Align::Left);
     let px = if order.expr.is_sum() { 42.0 } else { 48.0 };
     let word_w = c.text.measure(g.theme.word(), 30.0);
     let ew = expr_width(c, &order.expr, px);
@@ -597,14 +598,14 @@ fn draw_label_at(c: &mut Canvas, g: &Game, p: usize) {
     }
     if made.is_improper() && made.n > 0 {
         let (whole, rest) = made.mixed();
-        let s = if rest.n == 0 { format!("{whole} tam") } else { format!("{whole} tam {}", rest.reduced()) };
+        let s = if rest.n == 0 { trt("{} tam", &[&whole]) } else { trt("{} tam {}", &[&whole, &rest.reduced()]) };
         c.text(&s, x, y.min(476.0), 26.0, hex(0x7DD3FC), Align::Center);
     }
     if pl.trays.len() > 1 {
         c.text("2 tepsi", x, 530.0, 24.0, hexa(WHITE, 0.6), Align::Center);
     }
     if let Some(l) = g.order(p).locked_d {
-        c.text(&format!("{l}'lik dilim"), x, 700.0, 24.0, hex(0xFDBA74), Align::Center);
+        c.text(&trt("{}'lik dilim", &[&l]), x, 700.0, 24.0, hex(0xFDBA74), Align::Center);
         c.text("kilitli", x, 730.0, 24.0, hex(0xFDBA74), Align::Center);
     }
 }
@@ -643,11 +644,11 @@ fn draw_buttons_at(c: &mut Canvas, g: &Game, p: usize) {
         c.vgrad(r.x, r.y, r.w, r.h, 18.0, hexa(top, al), hexa(bot, al));
         c.rrect_stroke(r.x, r.y, r.w, r.h, 18.0, if active { 5.0 } else { 3.0 }, hexa(WHITE, if active { al } else { 0.5 * al }));
         if is_locked {
-            c.text(&format!("{d}'{}", dative(d)), r.cx() - 24.0, r.y + 40.0, 36.0, hexa(0x9CA3AF, al), Align::Center);
+            c.text(&trt("{}'{}", &[&d, &dative(d)]), r.cx() - 24.0, r.y + 40.0, 36.0, hexa(0x9CA3AF, al), Align::Center);
             draw_padlock(c, r.x + r.w - 30.0, r.y + 44.0, 26.0, 0xFDBA74);
             c.text("KİLİTLİ", r.cx(), r.y + 80.0, 22.0, hexa(0xFDBA74, al), Align::Center);
         } else {
-            c.text_outline(&format!("{d}'{}", dative(d)), r.cx(), r.y + 40.0, 44.0, hexa(WHITE, al), hexa(INK, al), Align::Center);
+            c.text_outline(&trt("{}'{}", &[&d, &dative(d)]), r.cx(), r.y + 40.0, 44.0, hexa(WHITE, al), hexa(INK, al), Align::Center);
             c.text("BÖL", r.cx(), r.y + 80.0, 24.0, hexa(WHITE, 0.9 * al), Align::Center);
         }
     }
@@ -772,25 +773,25 @@ fn draw_countdown(c: &mut Canvas, t: f32) {
 fn draw_over(c: &mut Canvas, g: &Game, t: f32) {
     c.rect(0.0, 0.0, W, H, hexa(0x060A16, 0.92 * (t / 0.4).min(1.0)));
     let title = match g.winner() {
-        Some(w) => (format!("{} KAZANDI!", P_NAMES[w]), P_COLORS[w].0),
+        Some(w) => (trt("{} KAZANDI!", &[&P_NAMES[w]]), P_COLORS[w].0),
         None => ("BERABERE!".to_string(), 0x64748B),
     };
     c.text_outline("SÜRE BİTTİ!", W / 2.0, 70.0, 56.0, hex(0xFF8C00), hex(INK), Align::Center);
     c.text_outline(&title.0, W / 2.0, 160.0, 104.0, hex(YELLOW), hex(title.1), Align::Center);
     let d = g.difficulty;
-    c.text(&format!("Mod: {} ({})  ·  {}  ·  {} sn", d.label(), d.subtitle(), g.theme.word(), g.duration), W / 2.0, 245.0, 34.0, hexa(WHITE, 0.85), Align::Center);
+    c.text(&trt("Mod: {} ({})  ·  {}  ·  {} sn", &[&d.label(), &d.subtitle(), &g.theme.word(), &g.duration]), W / 2.0, 245.0, 34.0, hexa(WHITE, 0.85), Align::Center);
     for p in 0..2 {
         let pl = &g.players[p];
         let x = if p == 0 { W * 0.26 } else { W * 0.74 };
         let mut y = 330.0;
         c.text_outline(P_NAMES[p], x, y, 52.0, hex(P_COLORS[p].1), hex(INK), Align::Center);
         y += 80.0;
-        c.text_outline(&format!("{} puan", pl.score), x, y, 76.0, hex(WHITE), hex(INK), Align::Center);
+        c.text_outline(&trt("{} puan", &[&pl.score]), x, y, 76.0, hex(WHITE), hex(INK), Align::Center);
         y += 80.0;
         for row in [
-            format!("Doğru servis: {}", pl.correct),
-            format!("Yanlış servis: {}", pl.wrong),
-            format!("En uzun seri: {}{}", pl.best_streak, if pl.best_streak >= CHEF_STREAK { "  (Usta Şef!)" } else { "" }),
+            trt("Doğru servis: {}", &[&pl.correct]),
+            trt("Yanlış servis: {}", &[&pl.wrong]),
+            trt("En uzun seri: {}{}", &[&pl.best_streak, &(if pl.best_streak >= CHEF_STREAK { "  (Usta Şef!)" } else { "" })]),
         ] {
             c.text(&row, x, y, 36.0, hex(WHITE), Align::Center);
             y += 48.0;
@@ -829,8 +830,8 @@ fn draw_menu(c: &mut Canvas, g: &Game) {
     c.background(key, |c| draw_menu_static(c, theme));
     let b = Buttons::get();
     let rows = [
-        (b.theme, format!("TEMA: {}", g.theme.word()), 0x7C2D12),
-        (b.duration, format!("SÜRE: {} sn", g.duration), 0x1E3A5F),
+        (b.theme, trt("TEMA: {}", &[&g.theme.word()]), 0x7C2D12),
+        (b.duration, trt("SÜRE: {} sn", &[&g.duration]), 0x1E3A5F),
         (b.mute, (if g.sound_on { "SES: AÇIK" } else { "SES: KAPALI" }).to_string(), if g.sound_on { 0x1C5A3E } else { 0x2A3140 }),
         (b.about, "HAKKINDA".to_string(), 0x475569),
         (b.quit, "ÇIKIŞ".to_string(), 0xB91C1C),

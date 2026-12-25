@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Bold font not found (the fonts-dejavu-core package must be installed)"
+
+msgid "1. OYUNCU"
+msgstr "PLAYER 1"
+
+msgid "2. OYUNCU"
+msgstr "PLAYER 2"
+
+msgid "Üç"
+msgstr "Three"
+
+msgid "Süre bitti!"
+msgstr "Time's up!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "You didn't serve anything!"
+
+msgid "Hiç yanlış yok!"
+msgstr "No mistakes at all!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "You need to be more careful!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "No mistakes, but you need to be faster!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "You need to be faster and more careful!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "{} slices is locked!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "Make it with an equivalent fraction."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → does not fit {} slices"
+
+msgid "Tepsi boşaltıldı."
+msgstr "Tray emptied."
+
+msgid "Tepsi boş!"
+msgstr "The tray is empty!"
+
+msgid "Önce dilimleri doldur."
+msgstr "Fill the slices first."
+
+msgid "USTA ŞEF!"
+msgstr "MASTER CHEF!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "Each serving is now worth ×1.5 points"
+
+msgid "Usta şef!"
+msgstr "Master chef!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "{} ordered → {} made"
+
+msgid "YANLIŞ KESİR!"
+msgstr "WRONG FRACTION!"
+
+msgid "Yanlış kesir!"
+msgstr "Wrong fraction!"
+
+msgid "Başla!"
+msgstr "Go!"
+
+msgid "İki"
+msgstr "Two"
+
+msgid "Bir"
+msgstr "One"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Player one wins!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Player two wins!"
+
+msgid "Berabere!"
+msgstr "Draw!"
+
+msgid "Pizza Ustası"
+msgstr "Pizza Master"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Version {}"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "A two-player fractions game (pizza or potion) for touch boards"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Free software, released under the GNU GPL 3.0 or later"
+
+msgid "Sistem dili"
+msgstr "System language"
+
+msgid "KAPAT"
+msgstr "CLOSE"
+
+msgid "Pizza / İksir Ustası"
+msgstr "Pizza / Potion Master"
+
+msgid "KOLAY"
+msgstr "EASY"
+
+msgid "ORTA"
+msgstr "MEDIUM"
+
+msgid "USTA"
+msgstr "MASTER"
+
+msgid "Basit kesirler"
+msgstr "Simple fractions"
+
+msgid "Denk kesirler"
+msgstr "Equivalent fractions"
+
+msgid "Toplama ve bileşik"
+msgstr "Addition and mixed numbers"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "Denominators 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "Order 1/2, make it with 8 slices"
+
+msgid "Sipariş paydası kilitli"
+msgstr "The order's denominator is locked"
+
+msgid "İki tepsi"
+msgstr "Two trays"
+
+msgid "PİZZA"
+msgstr "PIZZA"
+
+msgid "İKSİR"
+msgstr "POTION"
+
+msgid "EMİN MİSİN?"
+msgstr "ARE YOU SURE?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "BAŞLA!"
+msgstr "START!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "MASTER CHEF ×1.5"
+
+msgid "SERİ"
+msgstr "STREAK"
+
+msgid "SİPARİŞ {}"
+msgstr "ORDER {}"
+
+msgid "TEZGAH"
+msgstr "COUNTER"
+
+msgid "{} tam"
+msgstr "{} whole"
+
+msgid "{} tam {}"
+msgstr "{} whole {}"
+
+msgid "2 tepsi"
+msgstr "2 trays"
+
+msgid "{}'lik dilim"
+msgstr "{} slices"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "LOCKED"
+
+msgid "BÖL"
+msgstr "CUT"
+
+msgid "TEMİZLE"
+msgstr "CLEAR"
+
+msgid "SERVİS ET!"
+msgstr "SERVE!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "Read the orders, get ready!"
+
+msgid "{} KAZANDI!"
+msgstr "{} WINS!"
+
+msgid "BERABERE!"
+msgstr "DRAW!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "TIME'S UP!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "Mode: {} ({})  ·  {}  ·  {} s"
+
+msgid "{} puan"
+msgstr "{} points"
+
+msgid "Doğru servis: {}"
+msgstr "Correct servings: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "Wrong servings: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "Longest streak: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (Master Chef!)"
+
+msgid "Tekrar çalış:"
+msgstr "Practise again:"
+
+msgid "TEKRAR OYNA"
+msgstr "PLAY AGAIN"
+
+msgid "ANA MENÜ"
+msgstr "MAIN MENU"
+
+msgid "TEMA: {}"
+msgstr "THEME: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "TIME: {} s"
+
+msgid "SES: AÇIK"
+msgstr "SOUND: ON"
+
+msgid "SES: KAPALI"
+msgstr "SOUND: OFF"
+
+msgid "HAKKINDA"
+msgstr "ABOUT"
+
+msgid "ÇIKIŞ"
+msgstr "QUIT"
+
+msgid "PİZZA USTASI"
+msgstr "PIZZA MASTER"
+
+msgid "İKSİR USTASI"
+msgstr "POTION MASTER"
+
+msgid "Kesir Mutfağı"
+msgstr "Fraction Kitchen"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "Make the fraction the customer wants on your tray and SERVE it!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     equivalent fractions count too!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "Left half player 1 (blue), right half player 2 (orange). Pick the denominator, then touch the slices or drag your finger."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "Correct serving +100 points; 3 in a row = MASTER CHEF, every correct one after that ×1.5. A wrong serving makes you wait 1.5 s."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "The player with the most points when time runs out wins."
+
+msgid "Aferin!"
+msgstr "Well done!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Great!"
+
+msgid "Süpersin!"
+msgstr "You're super!"
+
+msgid "Çok güzel!"
+msgstr "Very nice!"
+
+msgid "Tebrikler!"
+msgstr "Congratulations!"
+
+msgid "AFERİN!"
+msgstr "WELL DONE!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "GREAT!"
+
+msgid "SÜPERSİN!"
+msgstr "YOU'RE SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "VERY NICE!"
+
+msgid "TEBRİKLER!"
+msgstr "CONGRATULATIONS!"
+
+msgid "saniye"
+msgstr "seconds"
+
+msgid "kilitli"
+msgstr "locked"

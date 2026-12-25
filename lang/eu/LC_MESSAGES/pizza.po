@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: eu\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Ez da letra lodirik aurkitu (fonts-dejavu-core paketea behar da)"
+
+msgid "1. OYUNCU"
+msgstr "1. JOKALARIA"
+
+msgid "2. OYUNCU"
+msgstr "2. JOKALARIA"
+
+msgid "Üç"
+msgstr "Hiru"
+
+msgid "Süre bitti!"
+msgstr "Denbora amaitu da!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "Ez duzu ezer zerbitzatu!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Hutsik ere ez!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "Arreta handiagoa jarri behar duzu!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "Hutsik ez, baina azkarrago ibili behar duzu!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "Azkarrago eta arretatsuago!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "{} zatitan moztea blokeatuta dago!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "Prestatu zatiki baliokide batekin."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → ez da {} zatitan sartzen"
+
+msgid "Tepsi boşaltıldı."
+msgstr "Erretilua hustu da."
+
+msgid "Tepsi boş!"
+msgstr "Erretilua hutsik dago!"
+
+msgid "Önce dilimleri doldur."
+msgstr "Bete zatiak lehenbizi."
+
+msgid "USTA ŞEF!"
+msgstr "SUKALDARI MAISUA!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "Orain zerbitzu bakoitzak ×1,5 balio du"
+
+msgid "Usta şef!"
+msgstr "Sukaldari maisua!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "{} eskatuta → {} eginda"
+
+msgid "YANLIŞ KESİR!"
+msgstr "ZATIKI OKERRA!"
+
+msgid "Yanlış kesir!"
+msgstr "Zatiki okerra!"
+
+msgid "Başla!"
+msgstr "Hasi!"
+
+msgid "İki"
+msgstr "Bi"
+
+msgid "Bir"
+msgstr "Bat"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Lehen jokalariak irabazi du!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Bigarren jokalariak irabazi du!"
+
+msgid "Berabere!"
+msgstr "Berdinketa!"
+
+msgid "Pizza Ustası"
+msgstr "Pizza-maisua"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "{} bertsioa"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "Birentzako zatikien jokoa ukipen-arbelerako (pizza edo edabea)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Software librea: GNU GPL 3.0 edo berriagoa"
+
+msgid "Sistem dili"
+msgstr "Sistemaren hizkuntza"
+
+msgid "KAPAT"
+msgstr "ITXI"
+
+msgid "Pizza / İksir Ustası"
+msgstr "Pizza- / edabe-maisua"
+
+msgid "KOLAY"
+msgstr "ERRAZA"
+
+msgid "ORTA"
+msgstr "ERTAINA"
+
+msgid "USTA"
+msgstr "MAISUA"
+
+msgid "Basit kesirler"
+msgstr "Zatiki errazak"
+
+msgid "Denk kesirler"
+msgstr "Zatiki baliokideak"
+
+msgid "Toplama ve bileşik"
+msgstr "Batuketa eta zenbaki mistoak"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "Izendatzaileak 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "1/2 eskatuta, egin 8 zatirekin"
+
+msgid "Sipariş paydası kilitli"
+msgstr "Eskaeraren izendatzailea blokeatuta"
+
+msgid "İki tepsi"
+msgstr "Bi erretilu"
+
+msgid "PİZZA"
+msgstr "PIZZA"
+
+msgid "İKSİR"
+msgstr "EDABEA"
+
+msgid "EMİN MİSİN?"
+msgstr "ZIUR?"
+
+msgid "MENÜ"
+msgstr "MENUA"
+
+msgid "BAŞLA!"
+msgstr "HASI!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "SUKALDARI MAISUA ×1,5"
+
+msgid "SERİ"
+msgstr "SEGIDA"
+
+msgid "SİPARİŞ {}"
+msgstr "{}. ESKAERA"
+
+msgid "TEZGAH"
+msgstr "MOSTRADOREA"
+
+msgid "{} tam"
+msgstr "{} oso"
+
+msgid "{} tam {}"
+msgstr "{} oso {}"
+
+msgid "2 tepsi"
+msgstr "2 erretilu"
+
+msgid "{}'lik dilim"
+msgstr "{} zati"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "BLOKEATUTA"
+
+msgid "BÖL"
+msgstr "MOZTU"
+
+msgid "TEMİZLE"
+msgstr "HUSTU"
+
+msgid "SERVİS ET!"
+msgstr "ZERBITZATU!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "Irakurri eskaerak eta prestatu!"
+
+msgid "{} KAZANDI!"
+msgstr "{}(E)K IRABAZI DU!"
+
+msgid "BERABERE!"
+msgstr "BERDINKETA!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "DENBORA AMAITU DA!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "Modua: {} ({})  ·  {}  ·  {} s"
+
+msgid "{} puan"
+msgstr "{} puntu"
+
+msgid "Doğru servis: {}"
+msgstr "Zerbitzu zuzenak: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "Zerbitzu okerrak: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "Segidarik luzeena: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (Sukaldari maisua!)"
+
+msgid "Tekrar çalış:"
+msgstr "Berriz landu:"
+
+msgid "TEKRAR OYNA"
+msgstr "JOLASTU BERRIRO"
+
+msgid "ANA MENÜ"
+msgstr "MENU NAGUSIA"
+
+msgid "TEMA: {}"
+msgstr "GAIA: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "DENBORA: {} s"
+
+msgid "SES: AÇIK"
+msgstr "SOINUA: BAI"
+
+msgid "SES: KAPALI"
+msgstr "SOINUA: EZ"
+
+msgid "HAKKINDA"
+msgstr "HONI BURUZ"
+
+msgid "ÇIKIŞ"
+msgstr "IRTEN"
+
+msgid "PİZZA USTASI"
+msgstr "PIZZA-MAISUA"
+
+msgid "İKSİR USTASI"
+msgstr "EDABE-MAISUA"
+
+msgid "Kesir Mutfağı"
+msgstr "Zatikien sukaldea"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "Prestatu erretiluan bezeroak eskatutako zatikia eta ZERBITZATU!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     baliokideek ere balio dute!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "Ezkerrean 1. jokalaria (urdina), eskuinean 2.a (laranja). Aukeratu izendatzailea, ukitu zatiak edo arrastatu hatza."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "Zerbitzu zuzena +100 puntu; 3 jarraian = SUKALDARI MAISUA, gero zuzen bakoitza ×1,5. Okerrak 1,5 s kentzen ditu."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "Denbora amaitzean puntu gehien dituenak irabazten du."
+
+msgid "Aferin!"
+msgstr "Ongi egina!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Bikain!"
+
+msgid "Süpersin!"
+msgstr "Izugarria zara!"
+
+msgid "Çok güzel!"
+msgstr "Oso ondo!"
+
+msgid "Tebrikler!"
+msgstr "Zorionak!"
+
+msgid "AFERİN!"
+msgstr "ONGI EGINA!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "BIKAIN!"
+
+msgid "SÜPERSİN!"
+msgstr "IZUGARRIA ZARA!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "OSO ONDO!"
+
+msgid "TEBRİKLER!"
+msgstr "ZORIONAK!"
+
+msgid "saniye"
+msgstr "segundo"
+
+msgid "kilitli"
+msgstr "blokeatuta"

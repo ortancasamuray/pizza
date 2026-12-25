@@ -1,0 +1,318 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: hu\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Nincs félkövér betűtípus (a fonts-dejavu-core csomag szükséges)"
+
+msgid "1. OYUNCU"
+msgstr "1. JÁTÉKOS"
+
+msgid "2. OYUNCU"
+msgstr "2. JÁTÉKOS"
+
+msgid "Üç"
+msgstr "Három"
+
+msgid "Süre bitti!"
+msgstr "Lejárt az idő!"
+
+msgid "Hiç servis yapmadın!"
+msgstr "Semmit sem szolgáltál fel!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Egy hiba sem volt!"
+
+msgid "Daha dikkatli olmalısın!"
+msgstr "Jobban kell figyelned!"
+
+msgid "Hiç yanlış yok, daha hızlı olmalısın!"
+msgstr "Nincs hiba, de gyorsabbnak kell lenned!"
+
+msgid "Daha hızlı ve daha dikkatli olmalısın!"
+msgstr "Gyorsabban és figyelmesebben!"
+
+msgid "{}'lik dilim kilitli!"
+msgstr "A(z) {} részre vágás zárolva!"
+
+msgid "Denk bir kesirle hazırla."
+msgstr "Készítsd el egyenlő törttel."
+
+msgid "{} → {} dilime sığmaz"
+msgstr "{} → nem fér el {} szeletben"
+
+msgid "Tepsi boşaltıldı."
+msgstr "A tálca kiürítve."
+
+msgid "Tepsi boş!"
+msgstr "Üres a tálca!"
+
+msgid "Önce dilimleri doldur."
+msgstr "Előbb töltsd meg a szeleteket."
+
+msgid "USTA ŞEF!"
+msgstr "MESTERSZAKÁCS!"
+
+msgid "Şimdi her servis ×1,5 puan"
+msgstr "Most minden felszolgálás ×1,5 pont"
+
+msgid "Usta şef!"
+msgstr "Mesterszakács!"
+
+msgid "{} istendi → {} yapıldı"
+msgstr "Rendelés: {} → elkészült: {}"
+
+msgid "YANLIŞ KESİR!"
+msgstr "ROSSZ TÖRT!"
+
+msgid "Yanlış kesir!"
+msgstr "Rossz tört!"
+
+msgid "Başla!"
+msgstr "Rajt!"
+
+msgid "İki"
+msgstr "Kettő"
+
+msgid "Bir"
+msgstr "Egy"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Az első játékos nyert!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "A második játékos nyert!"
+
+msgid "Berabere!"
+msgstr "Döntetlen!"
+
+msgid "Pizza Ustası"
+msgstr "Pizzamester"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "{} verzió"
+
+msgid "İki kişilik, dokunmatik tahta için kesirler oyunu (pizza ya da iksir)"
+msgstr "Kétszemélyes törtes játék érintőtáblára (pizza vagy bájital)"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Szabad szoftver: GNU GPL 3.0 vagy újabb"
+
+msgid "Sistem dili"
+msgstr "Rendszernyelv"
+
+msgid "KAPAT"
+msgstr "BEZÁRÁS"
+
+msgid "Pizza / İksir Ustası"
+msgstr "Pizza- / bájitalmester"
+
+msgid "KOLAY"
+msgstr "KÖNNYŰ"
+
+msgid "ORTA"
+msgstr "KÖZEPES"
+
+msgid "USTA"
+msgstr "MESTER"
+
+msgid "Basit kesirler"
+msgstr "Egyszerű törtek"
+
+msgid "Denk kesirler"
+msgstr "Egyenlő törtek"
+
+msgid "Toplama ve bileşik"
+msgstr "Összeadás és vegyes számok"
+
+msgid "Paydalar 2, 3, 4"
+msgstr "Nevezők: 2, 3, 4"
+
+msgid "1/2 iste, 8 dilimle yap"
+msgstr "1/2 a rendelés, 8 szeletből készítsd"
+
+msgid "Sipariş paydası kilitli"
+msgstr "A rendelés nevezője zárolva"
+
+msgid "İki tepsi"
+msgstr "Két tálca"
+
+msgid "PİZZA"
+msgstr "PIZZA"
+
+msgid "İKSİR"
+msgstr "BÁJITAL"
+
+msgid "EMİN MİSİN?"
+msgstr "BIZTOS?"
+
+msgid "MENÜ"
+msgstr "MENÜ"
+
+msgid "BAŞLA!"
+msgstr "RAJT!"
+
+msgid "USTA ŞEF ×1,5"
+msgstr "MESTERSZAKÁCS ×1,5"
+
+msgid "SERİ"
+msgstr "SOROZAT"
+
+msgid "SİPARİŞ {}"
+msgstr "{}. RENDELÉS"
+
+msgid "TEZGAH"
+msgstr "PULT"
+
+msgid "{} tam"
+msgstr "{} egész"
+
+msgid "{} tam {}"
+msgstr "{} egész {}"
+
+msgid "2 tepsi"
+msgstr "2 tálca"
+
+msgid "{}'lik dilim"
+msgstr "{} szelet"
+
+msgid "{}'{}"
+msgstr "{0}"
+
+msgid "KİLİTLİ"
+msgstr "ZÁROLVA"
+
+msgid "BÖL"
+msgstr "VÁGÁS"
+
+msgid "TEMİZLE"
+msgstr "ÜRÍTÉS"
+
+msgid "SERVİS ET!"
+msgstr "TÁLALÁS!"
+
+msgid "Siparişleri oku, hazırlan!"
+msgstr "Olvasd el a rendeléseket, készülj!"
+
+msgid "{} KAZANDI!"
+msgstr "{} NYERT!"
+
+msgid "BERABERE!"
+msgstr "DÖNTETLEN!"
+
+msgid "SÜRE BİTTİ!"
+msgstr "LEJÁRT AZ IDŐ!"
+
+msgid "Mod: {} ({})  ·  {}  ·  {} sn"
+msgstr "Mód: {} ({})  ·  {}  ·  {} mp"
+
+msgid "{} puan"
+msgstr "{} pont"
+
+msgid "Doğru servis: {}"
+msgstr "Jó felszolgálás: {}"
+
+msgid "Yanlış servis: {}"
+msgstr "Rossz felszolgálás: {}"
+
+msgid "En uzun seri: {}{}"
+msgstr "Leghosszabb sorozat: {}{}"
+
+msgid "  (Usta Şef!)"
+msgstr "  (Mesterszakács!)"
+
+msgid "Tekrar çalış:"
+msgstr "Gyakorold még:"
+
+msgid "TEKRAR OYNA"
+msgstr "JÁTÉK ÚJRA"
+
+msgid "ANA MENÜ"
+msgstr "FŐMENÜ"
+
+msgid "TEMA: {}"
+msgstr "TÉMA: {}"
+
+msgid "SÜRE: {} sn"
+msgstr "IDŐ: {} mp"
+
+msgid "SES: AÇIK"
+msgstr "HANG: BE"
+
+msgid "SES: KAPALI"
+msgstr "HANG: KI"
+
+msgid "HAKKINDA"
+msgstr "NÉVJEGY"
+
+msgid "ÇIKIŞ"
+msgstr "KILÉPÉS"
+
+msgid "PİZZA USTASI"
+msgstr "PIZZAMESTER"
+
+msgid "İKSİR USTASI"
+msgstr "BÁJITALMESTER"
+
+msgid "Kesir Mutfağı"
+msgstr "Törtek konyhája"
+
+msgid "Müşterinin istediği kesri tepsinde hazırla, SERVİS ET!"
+msgstr "Készítsd el a tálcán a kért törtet, és TÁLALD!"
+
+msgid "1/2 = 2/4 = 4/8     denk kesirler de kabul!"
+msgstr "1/2 = 2/4 = 4/8     az egyenlő törtek is jók!"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Paydayı seç, dilimlere dokun ya da parmağını sürükle."
+msgstr "Bal oldal: 1. játékos (kék), jobb oldal: 2. játékos (narancs). Válaszd ki a nevezőt, érintsd a szeleteket, vagy húzd az ujjad."
+
+msgid "Doğru servis +100 puan; üst üste 3 doğru = USTA ŞEF, sonraki her doğru ×1,5. Yanlış servis 1,5 sn bekletir."
+msgstr "Jó felszolgálás +100 pont; 3 jó egymás után = MESTERSZAKÁCS, utána minden jó ×1,5. A hiba 1,5 mp várakozás."
+
+msgid "Süre bitince en çok puanı olan kazanır."
+msgstr "Az idő végén a legtöbb pontot gyűjtő nyer."
+
+msgid "Aferin!"
+msgstr "Szép munka!"
+
+msgid "Bravo!"
+msgstr "Bravó!"
+
+msgid "Harika!"
+msgstr "Nagyszerű!"
+
+msgid "Süpersin!"
+msgstr "Szuper vagy!"
+
+msgid "Çok güzel!"
+msgstr "Nagyon szép!"
+
+msgid "Tebrikler!"
+msgstr "Gratulálunk!"
+
+msgid "AFERİN!"
+msgstr "SZÉP MUNKA!"
+
+msgid "BRAVO!"
+msgstr "BRAVÓ!"
+
+msgid "HARİKA!"
+msgstr "NAGYSZERŰ!"
+
+msgid "SÜPERSİN!"
+msgstr "SZUPER VAGY!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "NAGYON SZÉP!"
+
+msgid "TEBRİKLER!"
+msgstr "GRATULÁLUNK!"
+
+msgid "saniye"
+msgstr "másodperc"
+
+msgid "kilitli"
+msgstr "zárolva"

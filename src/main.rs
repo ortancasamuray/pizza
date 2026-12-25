@@ -16,6 +16,7 @@
 
 mod canvas;
 mod fractions;
+mod diller;
 mod game;
 mod hakkinda;
 mod input;
@@ -442,6 +443,7 @@ fn preview(dir: &str) -> Result<(), String> {
 }
 
 fn main() {
+    bacak_dil::baslat(diller::KATALOGLAR);
     let args: Vec<String> = std::env::args().collect();
     if args.iter().any(|a| a == "--anons-listesi") {
         for (text, file) in sound::PHRASES {
